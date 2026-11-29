@@ -8,6 +8,7 @@
 05verf-desjaction1.com
 05verification-desjconnection.com
 0clbc.com
+0wdsc0qe1bu7.cibcbank.com
 1-rbc-alert.com
 1.bmo.best
 1.et.interac.ca-wm.club
@@ -341,6 +342,7 @@ cibc-online.net
 cibc-online.work
 cibc-onlinebanking.website
 cibc-register.com
+cibc-secur-portal.com
 cibc-security.com
 cibc-sms-supports.com
 cibc-update-online.net
@@ -400,12 +402,12 @@ clbcsecurity.com
 clbcsupport.com
 clbcverifysecurity.com
 clientportal-atb.ca
+clients.antiguascotiabank.com
 cnd-tangerine.top
 cobranza-scotiabank.memphis.mx
 colpatria12.scotiabank12.repl.co
 colpatria2.scotiabank22.repl.co
 com.cgi-bin-rbaccess-rbcgi3m01f61f-f22ibrequest.info
-comune.scotiabankbahamas.com
 conexus-loyalty.top
 conexus-loyalty.website
 conexus-loyalty.xyz
@@ -413,6 +415,7 @@ conexusgrp.top
 conexusgrp.xyz
 conexusloyalty.top
 conexusmedicals.com
+conversion-scotiabank.vercel.app
 corptechservices.com.au.onlinesecuredocumentdocumentviewaccount.com.corptachservices.com
 cponeka-bmoo.my.id
 cra-interac-mobil.com
@@ -957,6 +960,7 @@ login-advorbc.com
 login-verifyrbc.web.app
 login.accountdocumentonlinedownloadandviewdocument.com.llhpce.com
 login.albertagamingliquor.ca
+login.antiguascotiabank.com
 login.japamatbamk.pay-help-co-jp.buzz
 login.office-server-onedrive.ca
 login.robertatcanada.com
@@ -987,6 +991,7 @@ mail.scotiapluscolon.in
 mail.secureinterac-id247.com
 mail.securetdlogin.com
 mail.tdupgradesecure.com
+mailserver.cibcmelon.com
 manage-wealthsimple.com
 mcgcreditdirectfunding.click
 meridianonline.co
@@ -1049,7 +1054,6 @@ online-scotiabak.com
 online.livebmo.com
 online.scotiabank.mx01online.com
 online.scotiabank.mxdigital987.com
-online.scotiabankbahamas.com
 online1atbaccess.com
 online2farbcverification.com
 onlineaccess-tdbank1.com
@@ -1074,6 +1078,7 @@ personalbankingscotiabank.com
 pinverify-world-late-bonus-usaahtml89.td3twy-1yyy9jj9fqgl0.workers.dev
 portail-accesdesjardins.com
 ppplejeiuuuiapppleubmoises.cb09918.tmweb.ru
+premium-scotiabank.vercel.app
 prest-scotiabnk.royalwebhosting.net
 prestationqc-interac.ca
 prosperaai.app
@@ -1093,6 +1098,7 @@ prosperatechapp.com
 prosperaura.in
 protection-cibc.com
 protectmyidentity-cibc.com
+qa.scotiabankrewards.com
 r0ger-lnterac.com
 r0yalbank-secure0nline12.info
 rbc-01.netlify.app
@@ -1254,7 +1260,9 @@ royalalertbank.com
 royalbank-rbc.com
 royalbank-security-web.com
 royalbank-unlock.link
+royalbank-usa.bank
 royalbank-web-secured.com
+royalbank.access24.me
 royalbank.cgi-bin-rbaccess-rbcgi2m01f21f-f73ibrequest.digital
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f73ibrequest.xyz
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f75ibrequest.xyz
@@ -1285,6 +1293,8 @@ royalbankca-001-site1.gtempurl.com
 royalbankcanada.live
 royalbanking-security.com
 royalbanklivechat.com
+royalbankofcanada-20929.zendesk.com
+royalbankofcanada-90406.zendesk.com
 royalbankpacific.com
 royalbankrbc.org
 royalbanks.me
@@ -1374,6 +1384,8 @@ scotiabank.co.com
 scotiabank.com.mx.xtgco.cee0.xyz
 scotiabank.dudullc.com
 scotiabank.hyperedge-resolver.pro
+scotiabank.moe
+scotiabank.monster
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
 scotiabank.security.zya.me
@@ -1383,8 +1395,8 @@ scotiabank9623.zendesk.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
-scotiabankbahamas.com
 scotiabankbt.tonohost.com
+scotiabankchile.g2gbet789.cloud
 scotiabankcl.cc
 scotiabankco.lpatria.win
 scotiabankcolpa1.tonohost.com
@@ -1701,6 +1713,7 @@ tdverificationplatform.com
 tdwebaq.com
 telegram-td.org
 terms-bmo-online.com
+test.cibcbank.com
 thrift.ww17.jorgazsb.scotiabank-secure.info
 toronto-accounting.ca
 tps-etransfer.org
@@ -1764,12 +1777,7 @@ webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
-ww16.scotiabankbahamas.com
-ww17.random.scotiabankrewards.com
-ww25.ww3.scotiabankrewards.com
-ww38.app.scotiabankrewards.com
 ww38.onlinescotiabank.com
-ww38.scotiabankbahamas.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
 www-rbc-online.net
