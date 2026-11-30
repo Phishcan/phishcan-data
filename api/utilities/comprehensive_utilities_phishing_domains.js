@@ -1130,6 +1130,7 @@ export const utilities_domains = [
   "sky-bell.co.kr",
   "sso-shaw.live",
   "start.captcha29.xyz",
+  "streameastlinks.net",
   "support_554645.chatromanesc.info",
   "support_6523.chatromanesc.info",
   "swbellupdate73.wixsite.com",
