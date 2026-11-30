@@ -400,6 +400,7 @@ clbcsecurity.com
 clbcsupport.com
 clbcverifysecurity.com
 clientportal-atb.ca
+clouduatservtrx.scotiabank.cl
 cnd-tangerine.top
 cobranza-scotiabank.memphis.mx
 colpatria12.scotiabank12.repl.co
@@ -1374,12 +1375,14 @@ scotiabank.ca.ssl-f45-sf.com
 scotiabank.ca.ssl9-cds-secure.com
 scotiabank.ca.w3-f5-d43-q0.com
 scotiabank.co.com
+scotiabank.com.cvrassociates.com
 scotiabank.com.mx.xtgco.cee0.xyz
 scotiabank.dudullc.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
 scotiabank.security.zya.me
+scotiabank.solutions
 scotiabank.whereisacopwhenyouneedone.com
 scotiabank1.com
 scotiabank9623.zendesk.com
@@ -1543,6 +1546,8 @@ security-alert-td.sbs
 security1bmo.com
 securityonlineclbc.com
 secvalmu96bm09zr.entendre.finance
+sel-test1.scotiabank.fi.cr
+sel-test2.scotiabank.fi.cr
 service-e83xtd91nu.warringtonislamicassociation.org.uk
 service-scoti.scotiabank0.repl.co
 service223accountdisable-42115462verify.start.page
@@ -1720,6 +1725,7 @@ trustinteracweb-ca.com
 trustlnterac1001ca.com
 trusttd.world
 uas2-cams-scotiabank.com
+uatscotiaweb.scotiabank.mx
 unlockmyscotiaonline.one
 unovasaverbc.com
 update-online.innerfitnesstd.com
@@ -1765,6 +1771,7 @@ webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
+ww17.online.scotiabankbahamas.com
 ww38.onlinescotiabank.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
