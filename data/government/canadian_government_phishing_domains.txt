@@ -23,11 +23,9 @@ arc-payments.com
 arc-portal-lime.vercel.app
 arc-premium-portal.vercel.app
 arc.credits-center.com
-arcinfo.media
 arcpayment.net
 arcportal.icu
 arcwebs.cf
-authenticra.net
 b46u5cra.top
 becu-verify.bmzimmigration.ca
 bellservicecanada.com
@@ -140,6 +138,7 @@ crarefundservices.ca
 craservices.599785.com
 deliveries-postcanada.ca
 delivery-postcanada.com
+depots.quebec
 directdepositmoneytransfer.cra.bahiabonitaflat.com.br
 directdepositmoneytransfer.cra.tahrin.com.tr
 e.canada-post-office.one
@@ -157,6 +156,7 @@ i3cra.com
 impotsverifications.fr
 info-parceipostcanada.com
 info-postcanadaparcel.com
+infocanadaimmigration.ca
 infocanadapost.com
 infocolis-relay.com
 infopostcanadatrack.com
