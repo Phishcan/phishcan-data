@@ -140,7 +140,6 @@ api.rbc.design
 api.scotia-connect-business.com
 api.scotiaconnect-business.cc
 api.scotiaconnect-businessdigital.co.com
-api2.scotiabankrewards.com
 app-bmo-enligne.net
 app-online-rbc.com
 app-tdweb.com
@@ -249,6 +248,7 @@ bmobankingverfiermail.com
 bmoclientaid.com
 bmoclientsecurity.com
 bmodeviceregister.com
+bmodevicerestore.com
 bmofunancialbank1verification661.ga
 bmofunancialbank1verification661.ml
 bmoharris.donfitzsimmons.com
@@ -261,6 +261,7 @@ bmoservice-alert.com
 bmosign-inonline.com
 bmoverify.com
 bmoverify.nl
+bmozonesecure.com
 buc7tdf.webcindario.com
 business-advertising-support-issue-id-829740.d3sjb7fkej4dsb.amplifyapp.com
 c-i-b-c-online.pro
@@ -309,7 +310,6 @@ canadasecureinterac.serveo.net
 canadatrust-interacwebsave.com
 carbcroyalbinfo.com
 caroyalrbcinfos.com
-cases-wealthsimple.com
 ch3-tdh5-hepmy.xyz
 chatbot-cibc-sbx.azurewebsites.net
 ci-bc-onlin.cyou
@@ -342,7 +342,6 @@ cibc-online.net
 cibc-online.work
 cibc-onlinebanking.website
 cibc-register.com
-cibc-secured-web.com
 cibc-security.com
 cibc-sms-supports.com
 cibc-update-online.net
@@ -364,7 +363,6 @@ cibc1-cancelationportal.help
 cibcaccess-portal.com
 cibcbankalert.com
 cibcc.ca
-cibccreditcards.com
 cibcdigitalbusiness.co.com
 cibcfcibalerts.tk
 cibcficb.com
@@ -388,8 +386,6 @@ cibcsecure-mobile.top
 cibcsecure-verify.top
 cibcsecure04-001-site1.etempurl.com
 cibcsecureo1-001-site1.htempurl.com
-cibcsecurepay.ca
-cibcsecurepay.com
 cibcservice.com
 cibcsimpletrade.top
 cibcupdate.desbi.com.my
@@ -422,6 +418,7 @@ cra100-interacwebtrust-ca.com
 crapayments-interac.support
 credito-scotiabank.sytes.net
 currency-etransfer.live
+customerverification-tangerine.com
 depositinteracrequest.com
 depositmoneytransfer.interac.qkvkervke.co.uk
 depositreqinterac.com
@@ -454,13 +451,10 @@ desjsupp.com
 desjval.info
 dev-bnk-scotiabank-peru.pantheonsite.io
 dev-www1-royalbank-com.pantheonsite.io
-dev.royalbank-interac.net
-dev.scotiabankrewards.com
 directcaisseinfo.xyz
 docusign-jn7.relbilling-reltdz-com-s-account.workers.dev
 donotreply-fcibcibc.gq
 dps-scotiabank.com
-draco.cibcbank.com
 dsj-accessd.desjardinsmaintenance.com
 e-interac.co
 e-interac.shop
@@ -498,7 +492,6 @@ easyweb.td-verification.com
 easywebbnpnortisbe.com
 easywebdesignpros.com
 easywebea.cfd
-easywebit.cloud
 easywebmake.org
 easywebpros.com
 easywebserveci.link
@@ -506,7 +499,6 @@ easywebservice.link
 easywebserviice.link
 easywebstatistics.com
 easywebsupportzone.com
-easywebtd.cc
 easywebtdverification.com
 easywebwallet.com
 easywebwerk-brand.org
@@ -1043,10 +1035,7 @@ notify.paymentsinterac.ca
 nw-secure-setdevice-icancel.com
 nwsecurity-setdevice-icancel.com
 o-td.com
-o71rbc9j.top
-oauth.cibcbank.com
 office365dumc0med5cibcugnc7dkvci2qbmrzo72wkguova62vqkkcib.softmail1.workers.dev
-omni.royalbank.com
 online-rb-c.netlify.app
 online-rbc-royal.netlify.app
 online-rbchome.com
@@ -1056,7 +1045,6 @@ online.livebmo.com
 online.scotiabank.mx01online.com
 online.scotiabank.mxdigital987.com
 online1atbaccess.com
-online2farbcverification.com
 onlineaccess-tdbank1.com
 onlinebanking-tdbank.duckdns.org
 onlinebanking.tdbank.com.authentication.login.2e4d508de463170e08b7662e4d508.wakeupbroadband.com
@@ -1087,7 +1075,6 @@ prosperacapitals.org
 prosperacapitaltrading.info
 prosperagenius.com
 prosperahead.ru
-prosperai.sbs
 prosperamovimiento.com
 prosperamundi.info
 prosperando.org
@@ -1099,7 +1086,6 @@ prosperatechapp.com
 prosperaura.in
 protection-cibc.com
 protectmyidentity-cibc.com
-pte.cibconline.itsasoftware.com
 r0ger-lnterac.com
 r0yalbank-secure0nline12.info
 rbc-01.netlify.app
@@ -1111,7 +1097,6 @@ rbc-5ce44.web.app
 rbc-5dba56.netlify.app
 rbc-8766.netlify.app
 rbc-8a0c63.netlify.app
-rbc-activation.com
 rbc-bnk.com
 rbc-c2d68f.netlify.app
 rbc-ca.com
@@ -1179,6 +1164,7 @@ rbclogin-line.web.app
 rbclogin.dd-dns.de
 rbcmontgomery.com
 rbcnakaocanada.crabdance.com
+rbconline-secureaccess.com
 rbconlinesecurity.ca
 rbconlinesignin.com
 rbconlinewebchat.web.app
@@ -1228,7 +1214,6 @@ rbcu2.my03.com
 rbcustomcabinets.online
 rbcverification.com
 rbcverify.com
-rbcverify2faauthentification.com
 rbcwealthmanagement.charitypro.ca
 rbcweb-alert.com
 rbcwebsecured.com
@@ -1259,7 +1244,6 @@ royalalertbank.com
 royalbank-rbc.com
 royalbank-security-web.top
 royalbank-unlock.link
-royalbank-web-secured.com
 royalbank.cgi-bin-rbaccess-rbcgi2m01f21f-f73ibrequest.digital
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f73ibrequest.xyz
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f75ibrequest.xyz
@@ -1318,7 +1302,6 @@ scotia-ca956.web.app
 scotia-clientvalidation.one
 scotia-connect-business.com
 scotia-connect.co.com
-scotia-connectlogin.com
 scotia-csausa-uat.castineapps.com
 scotia-d6547.firebaseapp.com
 scotia-e6048.vercel.app
@@ -1365,7 +1348,6 @@ scotiabank-helpdesk.com
 scotiabank-jm.com
 scotiabank-sign-in.com
 scotiabank-yieldmorefinancing.ca
-scotiabank.alshakhstrading.com
 scotiabank.assetlogins.com
 scotiabank.beonm.org
 scotiabank.ca.3ss-23r-s0.com
@@ -1377,10 +1359,8 @@ scotiabank.ca.ssl-f45-sf.com
 scotiabank.ca.ssl9-cds-secure.com
 scotiabank.ca.w3-f5-d43-q0.com
 scotiabank.co.com
-scotiabank.com.cvrassociates.com
 scotiabank.com.mx.xtgco.cee0.xyz
 scotiabank.dudullc.com
-scotiabank.forum
 scotiabank.hyperedge-resolver.pro
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
@@ -1512,7 +1492,6 @@ secure-site-builder--currentd.replit.app
 secure-supportdeskportal.live
 secure-truth-06ce.b8ktd1ll.workers.dev
 secure.rbcbankroyale.com
-secure.royalbank.com
 secure.royalbank.erafde.com
 secure.royalbank.irercc.com
 secure1-ca-interac.com
@@ -1532,6 +1511,7 @@ securemovers.ca
 securemycibc.digital
 securemyrbcdevice.com
 secureonline.tdonline.secaw.org
+secureonlinescotia.com
 securerbc-royalbank.com
 securerbcinfo.com
 securerbconline.com
@@ -1554,7 +1534,6 @@ servus-dibatanservicerss.xyz
 servusdex.com
 servusholdings.com
 servushq.com
-servustalk.com
 sign-in-tdcatrustweb.com
 sign-intrust-scotiaonline.com
 signin-cibc.com
@@ -1587,15 +1566,14 @@ tangerine.agency
 tangerine.club
 tangerine.online-auth.org
 tangerineaccessrestore.com
-tangerineacre.co
 tangerinehip.xyz
-tangerinehook.co
 tangerinemusic.de
 tangerinensalons.com
 tangerineorbit.xyz
 tangerinespea.monster
 tangerineworkshop.casa
 td-active01a.com
+td-alerts.email
 td-alertseasywb.com
 td-app1wb.com
 td-authweb.net
@@ -1693,7 +1671,6 @@ tdcardunlock.com
 tdfff.z13.web.core.windows.net
 tdgzin36bqr86m89u4ks.mbservicesyorkshire.co.uk
 tdonline-ca.cyou
-tdpartnersportal.com
 tdreset-business.com
 tdroneservices.com
 tdtrustweb.com
@@ -1749,7 +1726,6 @@ verifydiscrepencytd.com
 view-carr-logon-interac.com
 virement-lnterac-ca-bell.com
 virementinteracrecu0445.com
-vnet.web2bank.cibcbank.com
 w1bmo.org
 w1bmo.xyz
 we.activate-tdauth1.com
@@ -1770,14 +1746,7 @@ webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
-ww16.data.scotiabankrewards.com
-ww17.scotiabankbahamas.com
-ww25.random.scotiabankrewards.com
-ww38.api.royalbank-interac.net
-ww38.console.scotiabankrewards.com
-ww38.demo.scotiabankrewards.com
 ww38.onlinescotiabank.com
-ww9.cibcbank.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
 www-rbc-online.net
@@ -1790,7 +1759,6 @@ www1.bmo-online.tinycoconut.com
 www1.cibc.mobi.ebm-mobile-anp.cilbc.ws
 www1.cibconline.cibc.com.ebm-resources.index.html.ciibc.ws
 www1.loginbmo.xyz
-www1.royalbank.com
 www1.royalbank.com.id5di3b7fbf2e2a4d7f2b064a318ds31.shop
 www1rbcroyal.com
 www1rbcroyalalerts.com

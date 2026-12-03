@@ -1565,6 +1565,7 @@ export const investor_alerts_domains = [
   "www.eightcapinvest.com",
   "www.elitekryptohub.com",
   "www.eliuscash.com",
+  "www.ellismis.com",
   "www.emeraltrade.com",
   "www.ethdma.com",
   "www.exomarketspro.com",
