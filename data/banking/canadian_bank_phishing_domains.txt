@@ -1350,6 +1350,7 @@ scotiabank-sign-in.com
 scotiabank-yieldmorefinancing.ca
 scotiabank.assetlogins.com
 scotiabank.beonm.org
+scotiabank.booko.pro
 scotiabank.ca.3ss-23r-s0.com
 scotiabank.ca.mms-c4d-2w3.com
 scotiabank.ca.mrs-5fd-s3w.com
@@ -1389,6 +1390,7 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
+scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com
 scotiabankseguridad.simon12345679.repl.co
@@ -1742,6 +1744,7 @@ webinterac23-trustca.com
 webs.iiitd.edu.in
 webscotiavbaonline.com
 webserverhostdomain.365eservice.com.au
+website.cibconqbm.service.one
 webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev

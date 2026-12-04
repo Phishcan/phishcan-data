@@ -403,6 +403,7 @@ export const utilities_domains = [
   "eastlinkcustomercareservicestea.weebly.com",
   "eastlinkhgdghfjj.weebly.com",
   "eastlinkhomeofpeace.webflow.io",
+  "eastlinking.wixstudio.com",
   "eastlinkligfhfhdf.weebly.com",
   "eastlinkserver.wixsite.com",
   "eastlinkt.cc",
