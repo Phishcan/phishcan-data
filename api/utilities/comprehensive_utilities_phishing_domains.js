@@ -506,6 +506,7 @@ export const utilities_domains = [
   "myauthentaffairebellverify.com",
   "mybell-08.godaddysites.com",
   "mybell-109546.weeblysite.com",
+  "mybell-box-104044.square.site",
   "mybell-webmail.viaggiareincrediti.it",
   "mybell01-001-site1.1tempurl.com",
   "mybell0server0.weebly.com",
