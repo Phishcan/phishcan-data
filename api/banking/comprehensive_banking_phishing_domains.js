@@ -1363,6 +1363,7 @@ export const banking_domains = [
   "scotiabank.com.mx.xtgco.cee0.xyz",
   "scotiabank.dudullc.com",
   "scotiabank.hyperedge-resolver.pro",
+  "scotiabank.infosatdevolucion.workers.dev",
   "scotiabank.mx-xcom.xyz",
   "scotiabank.net.pe",
   "scotiabank.security.zya.me",
