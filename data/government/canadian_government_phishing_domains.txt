@@ -89,7 +89,6 @@ canadianrevenueagency-refund.verifiermmauth.com
 carevenueagencyservice.com
 cbsa-asfc.directsmailsolution.com
 cbsa.dyndns.dk
-cbsa.shop
 cc.canada-post-office.one
 cfspart-impots-france.impotsweb-fr.com
 claim-arc.xyz
@@ -119,6 +118,7 @@ cra-proto.github.io
 cra-signin.ca
 cra.business
 cra.canada-server.cc
+cra.claims
 cra18-taxreturn.info
 cra2.toservers.com
 cra29.cc
@@ -183,7 +183,6 @@ oneworldimmigration.ca
 online.claim-taxonlinegovernment.com
 onlines.claim-taxonline-govusa.com
 ontariocovidsupport.ca
-ontariotechsupport.com
 parceipostcanada.com
 parcel-canada-postecanada.codeanyapp.com
 parcel-canadapostweb-date.com
@@ -224,7 +223,6 @@ securetaxonline.com
 servicecanada.tech
 servicecolismondial.com
 services.cra-arc-gov-ca.org
-servicetaxi24.ch
 servicetrust-cra.com
 shipping-canada-post.com
 sk-postes.top
