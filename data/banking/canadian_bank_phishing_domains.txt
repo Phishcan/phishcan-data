@@ -348,7 +348,6 @@ cibc-infoapp.com
 cibc-log2.com
 cibc-mobi.me
 cibc-online-banking.com
-cibc-online.cc
 cibc-online.com
 cibc-online.net
 cibc-online.work
@@ -1252,6 +1251,7 @@ revenueqc-interac.ca
 revqc.alertsca.xyz
 royalalertbank.com
 royalbank-rbc.com
+royalbank-securelogin.com
 royalbank-security-web.top
 royalbank-unlock.link
 royalbank.cgi-bin-rbaccess-rbcgi2m01f21f-f73ibrequest.digital
@@ -1284,6 +1284,7 @@ royalbankca-001-site1.gtempurl.com
 royalbankcanada.live
 royalbanklivechat.com
 royalbankofai.com
+royalbankofcanadasupport.com
 royalbankpacific.com
 royalbankrbc.org
 royalbanks.me
@@ -1394,7 +1395,6 @@ scotiabankgift.com
 scotiabankhelpdesk.com
 scotiabankle.tonohost.com
 scotiabanklivehelpsupport.com
-scotiabankonline.com
 scotiabankonlineactivity.com
 scotiabankpee.eshost.com.ar
 scotiabankperu.eshost.com.ar
@@ -1505,7 +1505,6 @@ secure-scotiabank.sytes.net
 secure-site-builder--currentd.replit.app
 secure-supportdeskportal.live
 secure-truth-06ce.b8ktd1ll.workers.dev
-secure.cibc.cadd5.de
 secure.rbcbankroyale.com
 secure.royalbank.erafde.com
 secure.royalbank.irercc.com
@@ -1562,7 +1561,6 @@ snp14td.website
 specializedsilentdivisor.scotiabank0.repl.co
 summary-etransfer.live
 suntrustnationalbank.com
-support.cibc2dev.combocurve.com
 support.zoom.us.group-nbc.my.id
 support1-accesd.com
 supportdepositinterac.com
@@ -1758,7 +1756,6 @@ webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
-ww19.scotiabankonline.com
 ww38.onlinescotiabank.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
