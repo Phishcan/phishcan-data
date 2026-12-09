@@ -356,6 +356,7 @@ cibc-pin-reset.com
 cibc-register.com
 cibc-security.com
 cibc-sms-supports.com
+cibc-uat.transmit.security
 cibc-update-online.net
 cibc-webmobile.simcoecountywastesurvey.ca
 cibc.2app-access.com
@@ -1198,6 +1199,7 @@ rbcroyalbank.ca-web1.com
 rbcroyalbank.com.amsarmedical.com
 rbcroyalbank.com.karachijobsupdate.com
 rbcroyalbank.com.kerjapandai.com
+rbcroyalbank.com.masmedsa.com
 rbcroyalbank.com.tacosdonmanolito.com
 rbcroyalbank.mallmannconsultoria.com.br
 rbcroyalbank.netlify.app
@@ -1282,6 +1284,7 @@ royalbankatlas.com
 royalbankbusiness-admin.com
 royalbankca-001-site1.gtempurl.com
 royalbankcanada.live
+royalbanking.com.br
 royalbanklivechat.com
 royalbankofai.com
 royalbankpacific.com
@@ -1355,7 +1358,6 @@ scotiabank-gift.com
 scotiabank-glft.cc
 scotiabank-helpcentre.com
 scotiabank-helpdesk.com
-scotiabank-imp.penproplus.com
 scotiabank-jm.com
 scotiabank-sign-in.com
 scotiabank-uas6-cams.com
@@ -1376,12 +1378,12 @@ scotiabank.dudullc.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
-scotiabank.one
 scotiabank.security.zya.me
 scotiabank.whereisacopwhenyouneedone.com
 scotiabank1.com
 scotiabank9623.zendesk.com
 scotiabanka.cc
+scotiabankabiertodechile.cl
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
 scotiabankbt.tonohost.com
@@ -1403,6 +1405,7 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
+scotiabankreset.com
 scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com
@@ -1753,13 +1756,11 @@ webinterac23-trustca.com
 webs.iiitd.edu.in
 webscotiavbaonline.com
 webserverhostdomain.365eservice.com.au
-website.cibcxybop.service.one
 webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
 ww38.onlinescotiabank.com
-ww547.scotiabankjamaica.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
 www-rbc-online.net
