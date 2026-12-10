@@ -141,7 +141,6 @@ alertesilicium.ca
 alerts-rbc.com
 alertsbmo.com
 amende-enligne-qc.com
-amp-www-scotiabankweb-com-57d32261fd.pages.dev
 anixter-rbc.tk
 api.cibc-digital-business.me
 api.cibc-digital-business.net
@@ -397,7 +396,6 @@ cibcsecure-mobile.top
 cibcsecure-verify.top
 cibcsecure04-001-site1.etempurl.com
 cibcsecureo1-001-site1.htempurl.com
-cibcsecurepay.com
 cibcservice.com
 cibcsimpletrade.top
 cibcupdate.desbi.com.my
@@ -730,6 +728,8 @@ flido-lnteracpayeee.com
 flutter-td.com
 fondsrecuvirementetransfer055.com
 gcioutdooronline.info
+gcsbcgdl.scotiabank.com.mx
+gcsbcmty.scotiabank.com.mx
 getdeposit-lnteractransfer.live
 gotointerac.online.deposit.now.marketingbiz.com.au
 gov-lnterac.info
@@ -1062,6 +1062,12 @@ onlinebanking.tdbank.com.zlinkyemen.com
 onlineducationalguide.shop
 onlinesheetdocsm1-secondary.z13.web.core.windows.net
 onlinetdcard.com
+origin-dbr-digital.scotiabankcolpatria.com
+origin-dbr-sales.scotiabankcolpatria.com
+origin-digital.scotiabankcolpatria.com
+origin-sales.scotiabankcolpatria.com
+origin1-digital.scotiabankcolpatria.com
+origin1-sales.scotiabankcolpatria.com
 p.updateinfotd.top
 pagesystem4410220accountdisable23021-confirm.start.page
 paiementnumeriq-interac.ca.xsph.ru
@@ -1280,7 +1286,6 @@ royalbankatlas.com
 royalbankbusiness-admin.com
 royalbankca-001-site1.gtempurl.com
 royalbankcanada.live
-royalbankgenuity.ca
 royalbanklivechat.com
 royalbankofai.com
 royalbankpacific.com
@@ -1294,6 +1299,7 @@ royalrbcverify.com
 royaltrustrbc.com
 rsascotiaverification.com
 s.team-td.com
+sales.scotiabankcolpatria.com
 sc0tia-blckd19.com
 sc0tiabaank.zya.me
 scan.royalbank.pro
@@ -1347,7 +1353,6 @@ scotiabancl.cc
 scotiabank-1.scotiabankverif.repl.co
 scotiabank-1.scotiaverify.repl.co
 scotiabank-alert.net
-scotiabank-apac.uat.issuebook.ipreo.com
 scotiabank-canalesvirtuales.com
 scotiabank-chat.web.app
 scotiabank-cl.com
@@ -1375,16 +1380,16 @@ scotiabank.dudullc.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
+scotiabank.org
 scotiabank.security.zya.me
-scotiabank.uat.issuebook.ipreo.com
 scotiabank.whereisacopwhenyouneedone.com
 scotiabank1.com
 scotiabank9623.zendesk.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
+scotiabankarena5050.com
 scotiabankbt.tonohost.com
-scotiabankcanada.officespacesoftware.com
 scotiabankcl.cc
 scotiabankco.lpatria.win
 scotiabankcolpa1.tonohost.com
@@ -1654,6 +1659,7 @@ td.gametimeng.com
 td.gerberlumber.com.tiburonmechanical.com
 td.moqusopestore.top
 td.naylorbreen.com.tiburonmechanical.com
+td.onlinesecureportal.com
 td.paarlo.com.tiburonmechanical.com
 td.rumpusroompodcast.com
 td.secure-web1.com
