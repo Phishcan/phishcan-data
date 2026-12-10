@@ -179,6 +179,7 @@ bell-mail-ca.vercel.app
 bell-mail-ebon.vercel.app
 bell-mail.vercel.app
 bell-member.com
+bell-mint.com
 bell-mobilesupport.com
 bell-mobility-ref.org
 bell-mymts-mail-100147.weeblysite.com
@@ -202,6 +203,7 @@ bell-zurich.com
 bell.ca.invoice017306.com
 bell.ca.invoice6001795.com
 bell.e-transferts.com
+bell.energy
 bell.invoice.517-857.com
 bell.refund-3471-3421.com
 bell.sa.com
@@ -467,9 +469,9 @@ freedommobility-cashbackonline.com
 freedommobility-returnoverchage.com
 frommobile.000webhostapp.com
 fundfromtelus.site
+fundingbell.xyz
 funny-bell.82-165-162-55.plesk.page
 gerstelus.talk-systems.com
-givins-shaw-toolbox.com
 gmyshaw.com
 hbchydro.com
 help-rogers.com
@@ -558,7 +560,6 @@ nostalgic-shaw.107-174-39-119.plesk.page
 notice-videotron.com
 notifybellca.com
 notyetaeasteluserverifynow.weebly.com
-novusmc.help
 novusvolt.ca
 ns2.myshaw-sjrbca.com
 objective-bell.45-81-232-15.plesk.page
@@ -572,12 +573,12 @@ paymefidoref.com
 payment.rogersform.com
 payments.rogersform.ca
 paymfido.com
+payrogers.xyz
 phcehxhdtsjfa-shdgcehqsypkfej-vnhurwtrgsm-tttgjgfrexolitqte.bells000.dns.army
 pop-shaw.com
 pos-rogers.com
 pps-shaw.com
 priceless-shaw.45-88-108-231.plesk.page
-primus-agro.online
 primus-mailarchive.com
 primus-mailer-107162-104398.square.site
 primus-service.mom
@@ -606,6 +607,7 @@ register.telus.com.auth639.app
 renshawservices.uk
 resetshawupdate.framer.website
 resourcesbell.info
+resume-freedomobile.com
 rogers---appointments-105962.square.site
 rogers-100114.weeblysite.com
 rogers-100141.weeblysite.com
