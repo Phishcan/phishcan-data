@@ -26,7 +26,6 @@ arc-premium-portal.vercel.app
 arc.credits-center.com
 arcpayment.net
 arcportal.icu
-arcsecure.online
 arcwebs.cf
 becu-verify.bmzimmigration.ca
 bellservicecanada.com
