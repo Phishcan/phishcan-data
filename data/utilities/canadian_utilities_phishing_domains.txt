@@ -337,7 +337,6 @@ caaxrogers.ca
 cabellinvoice.online
 carrier-telus.info
 cashawebupdate.weebly.com
-claireforshaw.co.uk
 clever-shaw.172-245-8-50.plesk.page
 cogeco-102327.square.site
 cogeco-102387.weeblysite.com
@@ -346,8 +345,8 @@ cogeco-support.com
 cogeco.ca.caeqiri.com
 cogeco.ml
 connectrogers.weebly.com
-customercaretslbellnetstatement.weebly.com
 dev-bellbusiness.pantheonsite.io
+directbelle.xyz
 docusign-8pt.shawn-knowler-smcalgarys-com-s-account.workers.dev
 dripggust.fido-go.com
 dxsffdshawwebmail23.square.site
@@ -446,6 +445,7 @@ fido.ca.invoice72658.com
 fido.ca.invoice72661.com
 fido.ca.invoice91210.com
 fido.ca.invoice992817.com
+fido111ran.click
 fido755.info
 fidobonusx.com
 fidocareservices.com
@@ -730,6 +730,7 @@ rogersbonus.com
 rogerscable-support.com
 rogerscommunication247.weebly.com
 rogerscommunicationsvbnm.weebly.com
+rogerseabreezecabo.boats
 rogersemailverification011.square.site
 rogershawwebmail.weebly.com
 rogersinvoice.com
@@ -1070,7 +1071,6 @@ shaw-mail-104743.square.site
 shaw-onlines1477.weebly.com
 shaw-support-101814.square.site
 shaw-support.com
-shaw-technical.com
 shaw-tracker.pages.dev
 shaw-webmail-102298.weeblysite.com
 shaw-webmail-104660.weeblysite.com
@@ -1178,7 +1178,6 @@ tolls.eastlinkl.click
 tomyshaw.com
 toupdateyoursasktel.weebly.com
 transact-eastlink.sbs
-trustbell.in
 trustednovussecure.com
 verificationmailupdatebells.godaddysites.com
 verify-shawidcable-enhanced-8291.com
