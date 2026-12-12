@@ -372,7 +372,6 @@ cibcaccess-portal.com
 cibcbankalert.com
 cibcc.ca
 cibcdigitalbusiness.co.com
-cibcfcib-sb.login.sailpoint.com
 cibcfcibalerts.tk
 cibcficb.com
 cibcgg.com
@@ -1347,6 +1346,7 @@ scotiabank-alert.net
 scotiabank-canalesvirtuales.com
 scotiabank-chat.web.app
 scotiabank-cl.com
+scotiabank-creditos.online
 scotiabank-gift.com
 scotiabank-glft.cc
 scotiabank-helpcentre.com
@@ -1364,7 +1364,6 @@ scotiabank.ca.sco-rd2-3w.com
 scotiabank.ca.ssl-f45-sf.com
 scotiabank.ca.ssl9-cds-secure.com
 scotiabank.ca.w3-f5-d43-q0.com
-scotiabank.cayman.co
 scotiabank.co.com
 scotiabank.com.mx.xtgco.cee0.xyz
 scotiabank.dudullc.com
@@ -1373,6 +1372,7 @@ scotiabank.mx-xcom.xyz
 scotiabank.net.pe
 scotiabank.security.zya.me
 scotiabank.whereisacopwhenyouneedone.com
+scotiabank01.zendesk.com
 scotiabank1.com
 scotiabank9623.zendesk.com
 scotiabanka.cc
@@ -1397,7 +1397,6 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
-scotiabankpreprod.retailse.com
 scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com

@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-12T07:31:43Z",
+  "last_updated": "2026-12-12T19:33:33Z",
   "feeds": {
     "banking": {
-      "domains": 1782,
-      "new_domains": 5,
+      "domains": 1781,
+      "new_domains": 2,
       "source_file": "canadian_phish_banking_2026-12-12.txt"
     },
     "government": {
