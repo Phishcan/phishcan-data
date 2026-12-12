@@ -219,7 +219,6 @@ beta.duca.it
 billing-interactransfer.com
 billingetransfer.org
 billingupdatenetfix.ca
-bis-td.nu
 bm0-recovery.com
 bm0-verf12acti0n.com
 bm01u4w5.lol
@@ -373,6 +372,7 @@ cibcaccess-portal.com
 cibcbankalert.com
 cibcc.ca
 cibcdigitalbusiness.co.com
+cibcfcib-sb.login.sailpoint.com
 cibcfcibalerts.tk
 cibcficb.com
 cibcgg.com
@@ -486,6 +486,7 @@ e.t.interac.ca-acessd.club
 e.t.s.interac.ca-accesc.club
 e.t.s.interac.ca-app.club
 e.transfers.interac.ca-jc.org
+e2hz3-td6-4scy-689fa-10122026-aa.pages.dev
 ea-sywebcrx.cfd
 ea-sywebvh.cfd
 ea-sywebvk.cfd
@@ -1092,6 +1093,7 @@ prosperaourodinamica.pro
 prosperapp.xyz
 prosperarconproposito.com
 prosperars.com.br
+prosperati.se
 protection-cibc.com
 protectmyidentity-cibc.com
 r0ger-lnterac.com
@@ -1271,7 +1273,6 @@ royalbank.com.cgi-bin-rbaccess-rbcgi3m01f91f-f21ibrequest.top
 royalbank.com.elpeetha.com.au
 royalbank.gcplibrary.com
 royalbank.securityauditssl.com
-royalbank.sl.org
 royalbank2fa.com
 royalbankatlas.com
 royalbankbusiness-admin.com
@@ -1363,6 +1364,7 @@ scotiabank.ca.sco-rd2-3w.com
 scotiabank.ca.ssl-f45-sf.com
 scotiabank.ca.ssl9-cds-secure.com
 scotiabank.ca.w3-f5-d43-q0.com
+scotiabank.cayman.co
 scotiabank.co.com
 scotiabank.com.mx.xtgco.cee0.xyz
 scotiabank.dudullc.com
@@ -1395,6 +1397,7 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
+scotiabankpreprod.retailse.com
 scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com
