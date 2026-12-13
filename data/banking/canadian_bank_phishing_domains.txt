@@ -141,7 +141,6 @@ alerts-rbc.com
 alertsbmo.com
 amende-enligne-qc.com
 anixter-rbc.tk
-annualreport.scotiabank-centre.com
 api.cibc-digital-business.me
 api.cibc-digital-business.net
 api.cibc-digitalbusiness.co.com
@@ -1271,6 +1270,7 @@ royalbank.com.cgi-bin-rbaccess-rbcgi3m01f81f-f21ibrequest.top
 royalbank.com.cgi-bin-rbaccess-rbcgi3m01f91f-f21ibrequest.top
 royalbank.com.elpeetha.com.au
 royalbank.gcplibrary.com
+royalbank.io
 royalbank.securityauditssl.com
 royalbank2fa.com
 royalbankatlas.com
@@ -1280,7 +1280,6 @@ royalbankcanada.live
 royalbanklivechat.com
 royalbankofai.com
 royalbankpacific.com
-royalbankpst.com
 royalbankrbc.org
 royalbanks.me
 royalbankverifycompleteid.com
@@ -1377,7 +1376,6 @@ scotiabank9623.zendesk.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
-scotiabankarena5050.com
 scotiabankbt.tonohost.com
 scotiabankcl.cc
 scotiabankco.lpatria.win
@@ -1742,7 +1740,6 @@ we.activate-tdauth1.com
 wealthsimple-axlip.com
 wealthsimple-nqxip.com
 wealthsimplecom.com
-wealthsimpletaxinfo.com
 web.td-cabinet.com
 webapp-getdocumentodwnload-pacapp.malik-jaani786.workers.dev
 webcaisse.barbersiamvp.com
