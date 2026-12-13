@@ -141,6 +141,7 @@ alerts-rbc.com
 alertsbmo.com
 amende-enligne-qc.com
 anixter-rbc.tk
+annualreport.scotiabank-centre.com
 api.cibc-digital-business.me
 api.cibc-digital-business.net
 api.cibc-digitalbusiness.co.com
@@ -485,7 +486,6 @@ e.t.interac.ca-acessd.club
 e.t.s.interac.ca-accesc.club
 e.t.s.interac.ca-app.club
 e.transfers.interac.ca-jc.org
-e2hz3-td6-4scy-689fa-10122026-aa.pages.dev
 ea-sywebcrx.cfd
 ea-sywebvh.cfd
 ea-sywebvk.cfd
@@ -1280,6 +1280,7 @@ royalbankcanada.live
 royalbanklivechat.com
 royalbankofai.com
 royalbankpacific.com
+royalbankpst.com
 royalbankrbc.org
 royalbanks.me
 royalbankverifycompleteid.com
@@ -1346,7 +1347,6 @@ scotiabank-alert.net
 scotiabank-canalesvirtuales.com
 scotiabank-chat.web.app
 scotiabank-cl.com
-scotiabank-creditos.online
 scotiabank-gift.com
 scotiabank-glft.cc
 scotiabank-helpcentre.com
@@ -1372,12 +1372,12 @@ scotiabank.mx-xcom.xyz
 scotiabank.net.pe
 scotiabank.security.zya.me
 scotiabank.whereisacopwhenyouneedone.com
-scotiabank01.zendesk.com
 scotiabank1.com
 scotiabank9623.zendesk.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
+scotiabankarena5050.com
 scotiabankbt.tonohost.com
 scotiabankcl.cc
 scotiabankco.lpatria.win
@@ -1742,6 +1742,7 @@ we.activate-tdauth1.com
 wealthsimple-axlip.com
 wealthsimple-nqxip.com
 wealthsimplecom.com
+wealthsimpletaxinfo.com
 web.td-cabinet.com
 webapp-getdocumentodwnload-pacapp.malik-jaani786.workers.dev
 webcaisse.barbersiamvp.com
