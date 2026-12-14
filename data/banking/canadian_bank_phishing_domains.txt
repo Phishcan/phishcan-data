@@ -36,7 +36,6 @@
 1can-interac.com
 1cibc.mobi
 1clbc.com
-1desj-lcdverf.com
 1onlinebmo-banking.online
 1rbc-royalalert.com
 1rbcalertinfo.com
@@ -46,12 +45,10 @@
 1royalalertbank.com
 1royalbank-online.com
 1royalbank.net
-1scotla-mexico.com
 1secureverification-bmo.info
 1services-bancaires-bmo.com
 1tdverify.com
 1wvw.scotiaweb1-online-scotiabank.com
-1ww.scotiabank.com.online-scotiabnk3.com
 23bmohelpmanagement.icu
 24hrstrustedtd.com
 254.38-return-from-revenue-agency-interac.mangoleafresort.in
@@ -63,7 +60,6 @@
 4733-interac.com
 5-interac.com
 660-bmo-acceweb-auth.click
-acccweb.mouv.desjardinsway.com
 accdesjmouvonline.com
 accdweb01desjardins.com
 accept-ca-interac.com
@@ -88,14 +84,11 @@ accesd.desjardins-mobile.com
 accesd.desjardins-securise.com
 accesd.verification-desj.com
 accesd01verif.com
-accesd1uniock.com
-accesd2uniock.com
 accesdesjardins-authentification.online
 accesdval.info
 accesdvalidation.info
 accesdver.info
 accesdverification.info
-acceso.scotianenlinea.xyz
 access-interac-funds-cad-transf.com
 access-lnteractransfer.live
 access.tdbank.online.netspar.net
@@ -124,7 +117,6 @@ accweb.mouv.desjardinsca.com
 accweb.mouv.desjmob.com
 accweb4.com
 accwebmouv-desjardin.com
-accwebmov-desjardins.com
 accwebs01mouvdesjardins.com
 accwebservice.com
 admin.myrbcsecure.com
@@ -134,7 +126,6 @@ aeasyweb.lji.dlj.mybluehost.me
 alberta-account.ca
 albertahealthservicesinteraconlinetransfer.hostclone.com
 albertahealthservicesinteraconlinetransfer.mahlobynklap.com
-alert-easyweb-td.org
 alert4scotiabinfoverify.com
 alertesilicium.ca
 alerts-rbc.com
@@ -1058,6 +1049,7 @@ onlinebanking-tdbank.duckdns.org
 onlinebanking.tdbank.com.authentication.login.2e4d508de463170e08b7662e4d508.wakeupbroadband.com
 onlinebanking.tdbank.com.zlinkyemen.com
 onlineducationalguide.shop
+onlinescotiamobile.com
 onlinesheetdocsm1-secondary.z13.web.core.windows.net
 onlinetdcard.com
 p.updateinfotd.top
@@ -1247,6 +1239,7 @@ revenueqc-interac.ca
 revqc.alertsca.xyz
 royalalertbank.com
 royalbank-rbc.com
+royalbank-securelogin.com
 royalbank-unlock.link
 royalbank.cgi-bin-rbaccess-rbcgi2m01f21f-f73ibrequest.digital
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f73ibrequest.xyz
@@ -1270,7 +1263,6 @@ royalbank.com.cgi-bin-rbaccess-rbcgi3m01f81f-f21ibrequest.top
 royalbank.com.cgi-bin-rbaccess-rbcgi3m01f91f-f21ibrequest.top
 royalbank.com.elpeetha.com.au
 royalbank.gcplibrary.com
-royalbank.io
 royalbank.securityauditssl.com
 royalbank2fa.com
 royalbankatlas.com
@@ -1395,6 +1387,7 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
+scotiabankprevencion.com
 scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com
@@ -1444,6 +1437,7 @@ scotianbnkas.casa
 scotianetuy-d.webcindario.com
 scotianext.info
 scotianiniciowieur.atwebpages.com
+scotiaonline-login-secure.com
 scotiaonline-signin.com
 scotiaonline-web-service.com
 scotiaonline.com-ssl-m.top
@@ -1501,6 +1495,7 @@ secure-scotiabank.sytes.net
 secure-site-builder--currentd.replit.app
 secure-supportdeskportal.live
 secure-truth-06ce.b8ktd1ll.workers.dev
+secure.cibc.cadd5.help
 secure.rbcbankroyale.com
 secure.royalbank.erafde.com
 secure.royalbank.irercc.com
