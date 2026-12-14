@@ -161,6 +161,7 @@ aut1h-easyweb.com
 auth-bankofamericasupport-easywebusa.com
 auth-rbcsecurity.serveirc.com
 auth-royalbank.com
+auth-scotiabank.com
 auth-td-online.link
 auth-td-online.xyz
 auth-tdsecure.net
@@ -352,6 +353,7 @@ cibc.accessclientcard1.com
 cibc.accessclientcard7.com
 cibc.app-secure2.com
 cibc.at
+cibc.client.insure
 cibc.clientcardreset.com
 cibc.mobi.ebm-mobile-anp.cilbc.ws
 cibc.online-mobi1.com
@@ -716,6 +718,8 @@ fld0-lnt3r4c.com
 flido-lnteracpayeee.com
 flutter-td.com
 fondsrecuvirementetransfer055.com
+fr-cle-digitale-mescomptes.com
+gatewayinterac.com
 gcioutdooronline.info
 getdeposit-lnteractransfer.live
 go-easyweb.com
@@ -1049,7 +1053,6 @@ onlinebanking-tdbank.duckdns.org
 onlinebanking.tdbank.com.authentication.login.2e4d508de463170e08b7662e4d508.wakeupbroadband.com
 onlinebanking.tdbank.com.zlinkyemen.com
 onlineducationalguide.shop
-onlinescotiamobile.com
 onlinesheetdocsm1-secondary.z13.web.core.windows.net
 onlinetdcard.com
 p.updateinfotd.top
@@ -1239,7 +1242,6 @@ revenueqc-interac.ca
 revqc.alertsca.xyz
 royalalertbank.com
 royalbank-rbc.com
-royalbank-securelogin.com
 royalbank-unlock.link
 royalbank.cgi-bin-rbaccess-rbcgi2m01f21f-f73ibrequest.digital
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f73ibrequest.xyz
@@ -1361,6 +1363,7 @@ scotiabank.dudullc.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
+scotiabank.org
 scotiabank.security.zya.me
 scotiabank.whereisacopwhenyouneedone.com
 scotiabank1.com
@@ -1387,7 +1390,6 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
-scotiabankprevencion.com
 scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com
@@ -1437,7 +1439,6 @@ scotianbnkas.casa
 scotianetuy-d.webcindario.com
 scotianext.info
 scotianiniciowieur.atwebpages.com
-scotiaonline-login-secure.com
 scotiaonline-signin.com
 scotiaonline-web-service.com
 scotiaonline.com-ssl-m.top
@@ -1495,7 +1496,6 @@ secure-scotiabank.sytes.net
 secure-site-builder--currentd.replit.app
 secure-supportdeskportal.live
 secure-truth-06ce.b8ktd1ll.workers.dev
-secure.cibc.cadd5.help
 secure.rbcbankroyale.com
 secure.royalbank.erafde.com
 secure.royalbank.irercc.com

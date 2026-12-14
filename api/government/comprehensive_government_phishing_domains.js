@@ -200,7 +200,6 @@ export const government_domains = [
   "postescanada.art",
   "qc-r3pai3m3nt-cag0uv.com",
   "quebecdepotenligne.com",
-  "redeliverypostcanada.info",
   "ref-cra.xyz",
   "refundinteraccanadarevenueagencyonline.com",
   "refundtax-edd.com",
