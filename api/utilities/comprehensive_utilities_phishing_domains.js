@@ -343,7 +343,6 @@ export const utilities_domains = [
   "cogeco-support.com",
   "cogeco.ca.caeqiri.com",
   "cogeco.ml",
-  "cogeco.mywebselfsite.net",
   "connectrogers.weebly.com",
   "dev-bellbusiness.pantheonsite.io",
   "docusign-8pt.shawn-knowler-smcalgarys-com-s-account.workers.dev",
