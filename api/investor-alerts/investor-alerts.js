@@ -1192,6 +1192,7 @@ export const investor_alerts = [
   "starkivo.com",
   "starseabit.com",
   "startwaypro.com",
+  "starwavefx.com",
   "status.com",
   "statustips.com",
   "steadygrant.com",
