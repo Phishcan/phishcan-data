@@ -19,7 +19,6 @@ export const government_domains = [
   "antai-gouv.essipun-on-sea.com",
   "anti-drop-onlinetax.com",
   "apps3-ams-sga-arc-gc.18cra.com",
-  "aramex.track-qc.com",
   "arc-invoice-1i1.pages.dev",
   "arc-p2p-payments.vercel.app",
   "arc-payments.com",

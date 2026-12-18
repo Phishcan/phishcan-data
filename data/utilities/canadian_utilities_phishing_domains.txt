@@ -151,6 +151,7 @@ bell-aliant-106993.weeblysite.com
 bell-aliant-108088.square.site
 bell-alliant-ca.vercel.app
 bell-alliant-mail-six.vercel.app
+bell-aroma.com
 bell-bara.com
 bell-bell.webflow.io
 bell-bill.com
@@ -347,6 +348,7 @@ cogeco.ml
 connectrogers.weebly.com
 dev-bellbusiness.pantheonsite.io
 docusign-8pt.shawn-knowler-smcalgarys-com-s-account.workers.dev
+dripggust.fido-go.com
 dxsffdshawwebmail23.square.site
 eastlink-100337.weeblysite.com
 eastlink-100406.weeblysite.com
@@ -427,6 +429,7 @@ fid0mobile.com
 fido-clients.online
 fido-concern-0110.com
 fido-facility.cz
+fido-go.com
 fido-mobile.xyz
 fido-mobility-devicesplan.com
 fido-provider.info
@@ -695,6 +698,7 @@ rogers-mail-109337.weeblysite.com
 rogers-mail-109925.weeblysite.com
 rogers-nine.vercel.app
 rogers-omega.vercel.app
+rogers-payment.vh18765.vh.net.pl
 rogers-qk72.vercel.app
 rogers-self.vercel.app
 rogers-service-107312.weeblysite.com
