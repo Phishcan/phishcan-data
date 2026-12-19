@@ -253,6 +253,7 @@ export const utilities_domains = [
   "bellmail-100887.weeblysite.com",
   "bellmailingupjected457899079sbcmailingupjected45677899079was123.weebly.com",
   "bellmaillll.weebly.com",
+  "bellmailupdateavailable.weebly.com",
   "bellmerebedlinen.online",
   "bellmobile-provider.com",
   "bellmobile.help",
