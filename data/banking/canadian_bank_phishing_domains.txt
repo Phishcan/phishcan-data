@@ -170,7 +170,6 @@ aut1h-easyweb.com
 auth-bankofamericasupport-easywebusa.com
 auth-rbcsecurity.serveirc.com
 auth-royalbank.com
-auth-scotiabankonline.com
 auth-td-online.link
 auth-td-online.xyz
 auth-tdsecure.net
@@ -403,7 +402,6 @@ cibcservice.com
 cibcsimpletrade.top
 cibcsr.com
 cibcupdate.desbi.com.my
-cibcvdev.wwwen.cyduslogin.srv837634.hstgr.cloud
 cibcverify-logon.top
 claim.secure-lnterac.com
 clbc-clbcreset.com
@@ -758,7 +756,6 @@ i.e.t.interac.ca-si.org
 imacesent-interacuseful.info
 immediate-interac.com
 in-terac-confirme.com
-info.rbcroyalbankinfo.ink
 infocaisse-secure.xyz
 infointerace.ca
 infosdesj-confirm.com
@@ -1209,6 +1206,7 @@ rbcroyalbank.ca-web1.com
 rbcroyalbank.com.amsarmedical.com
 rbcroyalbank.com.karachijobsupdate.com
 rbcroyalbank.com.kerjapandai.com
+rbcroyalbank.com.nm-consultancy.com
 rbcroyalbank.com.tacosdonmanolito.com
 rbcroyalbank.mallmannconsultoria.com.br
 rbcroyalbank.netlify.app
@@ -1219,7 +1217,6 @@ rbcroyalbank.web-online1.com
 rbcroyalbank1.com
 rbcroyalbank1.netlify.app
 rbcroyalbankcom.testdebit.co
-rbcroyalbankinfo.ink
 rbcroyalbankofcanadasecuresignin.roadstarmusicstudio.com
 rbcroyalbankreset.ca
 rbcroyalbark.com
@@ -1392,7 +1389,6 @@ scotiabank.dudullc.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
-scotiabank.pictures
 scotiabank.security.zya.me
 scotiabank.whereisacopwhenyouneedone.com
 scotiabank1.com
@@ -1554,6 +1550,7 @@ secureroyal1rbconline.com
 securesign-rbcroyal.com
 securetd.dd-dns.de
 securetdlogin.com
+securetdonline.com
 securetransfer0111.ca
 security-alert-td.sbs
 security1bmo.com
@@ -1781,7 +1778,6 @@ webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
-ww17.e.scotiabankrewards.com
 ww38.onlinescotiabank.com
 www-1auth-td.com
 www-bmo-servicesenligne.com

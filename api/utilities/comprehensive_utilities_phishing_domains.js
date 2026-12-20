@@ -1194,7 +1194,6 @@ export const utilities_domains = [
   "techsupport-shaw.com",
   "techsupport-telus.com",
   "telecom.taskfido.com",
-  "telus-digitals.com",
   "telus-secure.net",
   "telus-securemobility.com",
   "telus-support.com",
