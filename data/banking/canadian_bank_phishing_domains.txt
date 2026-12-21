@@ -372,6 +372,7 @@ cibc.web-2app.com
 cibc.web-mobi2.com
 cibc0nline.com
 cibcaccess-portal.com
+cibcbank.lovable.app
 cibcbankalert.com
 cibcc.ca
 cibccr.com
@@ -446,6 +447,7 @@ desjardins-accesportailsd.com
 desjardins-accweb-enligne-secure.com
 desjardins-connexion.com
 desjardins-info24.com
+desjardins-login.vercel.app
 desjardins-portail.com
 desjardins-portailaccesm.com
 desjardins-portailaccessd.com
@@ -1007,7 +1009,9 @@ mail.scotiapluscolon.in
 mail.secureinterac-id247.com
 mail.securetdlogin.com
 mail.tdupgradesecure.com
+mailgate.web2bank.cibcbank.com
 manage-wealthsimple.com
+manage.scotiabankrewards.com
 meridianonline.co
 mescomptes-sgpart.ortodontica.mx
 mi-scotiaseguridadvhost217625.lowhost.ru
@@ -1089,6 +1093,7 @@ ppplejeiuuuiapppleubmoises.cb09918.tmweb.ru
 premium-scotiabank.vercel.app
 prest-scotiabnk.royalwebhosting.net
 prestationqc-interac.ca
+preview.cibcchr.com
 prosperabit-ai.digital
 prosperacapitals.org
 prosperacapitaltrading.info
@@ -1206,7 +1211,6 @@ rbcroyalbank.ca-web1.com
 rbcroyalbank.com.amsarmedical.com
 rbcroyalbank.com.karachijobsupdate.com
 rbcroyalbank.com.kerjapandai.com
-rbcroyalbank.com.nm-consultancy.com
 rbcroyalbank.com.tacosdonmanolito.com
 rbcroyalbank.mallmannconsultoria.com.br
 rbcroyalbank.netlify.app
@@ -1778,6 +1782,7 @@ webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
+ww38.notexistsww5.scotiabankrewards.com
 ww38.onlinescotiabank.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
