@@ -127,6 +127,7 @@ accwebmouv-desjardin.com
 accwebmov-desjardins.com
 accwebs01mouvdesjardins.com
 accwebservice.com
+admin.app.antiguascotiabank.com
 admin.myrbcsecure.com
 admin.scotiaverificationregistry.com
 adobes.com.onlineaccountdownloadandviewaccountsskanemfcjxwh.intll1.com
@@ -146,6 +147,7 @@ api.cibc-digital-business.net
 api.cibc-digitalbusiness.co.com
 api.cibc.at
 api.rbc.design
+api.rbc889.com
 api.scotia-connect-business.com
 api.scotiaconnect-business.cc
 api.scotiaconnect-businessdigital.co.com
@@ -185,6 +187,7 @@ auth2onlinescotia.com
 auth2scotiaonline.com
 auth4scotiaonline.com
 authencation-td-easyweb.org
+authenticate-tdbank.com
 authenticateform-rbcmobileappssl.info
 authentication-td-koanip.com
 authentication-td-mobile.cyou
@@ -249,6 +252,7 @@ bmo.personal-verifications.com
 bmo.personnal-verifications.com
 bmo.security-verifications.com
 bmo.tfcum.com
+bmo.to
 bmo.verification-securite.com
 bmo1-account.estiloinsano.com
 bmo1-center.com
@@ -374,6 +378,7 @@ cibc.clientcardreset.com
 cibc.de
 cibc.mobi.ebm-mobile-anp.cilbc.ws
 cibc.online-mobi1.com
+cibc.pl
 cibc.site
 cibc.web-2app.com
 cibc.web-mobi2.com
@@ -888,6 +893,7 @@ interac.hydro-ontar.com
 interac.online.revenue.agency.l3d3dy5hchbszs5jb2trl002.paomendieta.com
 interac.pcrentacar.com.br
 interac.pizzariadopan.com.br
+interac.pl
 interac.pro
 interac.qc-hydro.com
 interac.recipes
@@ -922,6 +928,7 @@ interacemtllc.com
 interacepaiements.fr
 interacerefund.com
 interacetrans.com
+interacetransfer.online
 interacgateway.com
 interacgov-ref.org
 interacifeful-interafekition-minifalihood.org
@@ -1043,7 +1050,6 @@ mon-espace-securise-interac.com
 moncompte-bmo.net
 moncomptebmo-enligne.net
 monsupportdecompte.info
-mx10.web2bank.cibcbank.com
 my-overviewtd.com
 my-rbc.us
 my-sharepoint-access.fusionenterprises.ca
@@ -1063,6 +1069,7 @@ myscotiadevice.live
 myweb-app-td.com
 n5t6rbc.top
 naa.rbc.mybluehost.me
+nationalbank.finance
 nationalbank.info
 nationalbank.ruhr
 nationalbank.webcindario.com
@@ -1076,6 +1083,7 @@ nova-scotia-bliss.net
 nw-secure-setdevice-icancel.com
 nwsecurity-setdevice-icancel.com
 office365dumc0med5cibcugnc7dkvci2qbmrzo72wkguova62vqkkcib.softmail1.workers.dev
+old-login.antiguascotiabank.com
 online-rb-c.netlify.app
 online-rbc-royal.netlify.app
 online-rbchome.com
@@ -1109,6 +1117,7 @@ ppplejeiuuuiapppleubmoises.cb09918.tmweb.ru
 premium-scotiabank.vercel.app
 prest-scotiabnk.royalwebhosting.net
 prestationqc-interac.ca
+propiedadesusadas-scotiabank.merchantscommercialbank.com
 prosperabit-ai.digital
 prosperacapitals.org
 prosperacapitaltrading.info
@@ -1165,6 +1174,7 @@ rbc.app-connexion.com
 rbc.app-enligneweb.com
 rbc.application-web.com
 rbc.ca-authid.com
+rbc.co.ke
 rbc.com.10-123-43-27.com
 rbc.com.ua
 rbc.com.verisslfy.com
@@ -1173,6 +1183,8 @@ rbc.connexion1id.com
 rbc.design
 rbc.enligne-connexion.com
 rbc.enligne-secure.com
+rbc.es
+rbc.net.nz
 rbc.personalizedprescribing.com
 rbc.re
 rbc.reactivateacccount.com
@@ -1239,6 +1251,7 @@ rbcroyalbank.web-online1.com
 rbcroyalbank1.com
 rbcroyalbank1.netlify.app
 rbcroyalbankcom.testdebit.co
+rbcroyalbankinfo.ink
 rbcroyalbankofcanadasecuresignin.roadstarmusicstudio.com
 rbcroyalbankreset.ca
 rbcroyalbanks.com
@@ -1325,6 +1338,7 @@ royalbankpacific.com
 royalbankr.com
 royalbankrbc.org
 royalbanks.me
+royalbankservices.com
 royalbankverifycompleteid.com
 royalcanadasecure.com
 royalrbc-info.com
@@ -1395,6 +1409,8 @@ scotiabank-glft.cc
 scotiabank-helpcentre.com
 scotiabank-helpdesk.com
 scotiabank-jm.com
+scotiabank-mx.cc
+scotiabank-secure.info
 scotiabank-sign-in.com
 scotiabank-yieldmorefinancing.ca
 scotiabank.assetlogins.com
@@ -1409,9 +1425,10 @@ scotiabank.ca.ssl9-cds-secure.com
 scotiabank.ca.w3-f5-d43-q0.com
 scotiabank.co.com
 scotiabank.com.mx.xtgco.cee0.xyz
+scotiabank.com.partner-viessmann.it
 scotiabank.dudullc.com
+scotiabank.exposed
 scotiabank.hyperedge-resolver.pro
-scotiabank.iberonex.com
 scotiabank.mx-xcom.xyz
 scotiabank.net.pe
 scotiabank.security.zya.me
@@ -1422,6 +1439,7 @@ scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
 scotiabankbt.tonohost.com
+scotiabankchile.com
 scotiabankcl.cc
 scotiabankco.lpatria.win
 scotiabankcolpa1.tonohost.com
@@ -1440,6 +1458,7 @@ scotiabankperu.eshost.com.ar
 scotiabankperum.eshost.com.ar
 scotiabankpeweb.eshost.com.ar
 scotiabankpr.eshost.com.ar
+scotiabanks.finance
 scotiabanks.net
 scotiabanks.online-logins.com
 scotiabanks.sbusonline.com
@@ -1711,7 +1730,9 @@ tdaccessportal.com
 tdauthenticate-portal.com
 tdbank-mobile.duckdns.org
 tdbank-onlinebanking1.com
+tdbank-onlinesecure.com
 tdbank.afe.wiki
+tdbank.de
 tdbank.kindlingministries.com
 tdbankdocuments.com
 tdbankingsecured.com
@@ -1802,10 +1823,8 @@ webscotiavbaonline.com
 webserverhostdomain.365eservice.com.au
 webstartd-trezio.wixstudio.com
 wellwornbeautifulspyware.scotiabank02.repl.co
-wildcard.notexistsww5.scotiabankrewards.com
 worker-webmai-std-suite4e.ronlbfield.workers.dev
 worldwide-interactivepay.icu
-ww16.ww25.pte.cibconline.itsasoftware.com
 ww38.onlinescotiabank.com
 www-1auth-td.com
 www-bmo-servicesenligne.com
