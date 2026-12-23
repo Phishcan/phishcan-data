@@ -1,4 +1,5 @@
 export const utilities_domains = [
+  "00rogers-tele-com.info",
   "1-833-rogers.com",
   "1-844-rogers.com",
   "107686-webmail-bell-index-csi.weebly.com",
@@ -762,6 +763,7 @@ export const utilities_domains = [
   "wm-shawlogin76.framer.website",
   "wm-webmail-shaw31.framer.website",
   "wwbellca.vercel.app",
+  "www.www.www.www.login-onelogin.campbell-road.com",
   "xplornetemail.weebly.com",
   "xplornetvoice-webmail.pages.dev",
   "yahoorogersverify.netlify.app"

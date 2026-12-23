@@ -136,7 +136,6 @@ api.cibc-digital-business.net
 api.cibc-digitalbusiness.co.com
 api.cibc.at
 api.rbc.design
-api.rbc889.com
 api.scotia-connect-business.com
 api.scotiaconnect-business.cc
 api.scotiaconnect-businessdigital.co.com
@@ -159,7 +158,6 @@ aut1h-easyweb.com
 auth-bankofamericasupport-easywebusa.com
 auth-rbcsecurity.serveirc.com
 auth-royalbank.com
-auth-scotiabankpin.com
 auth-td-online.link
 auth-td-online.xyz
 auth-tdsecure.net
@@ -319,7 +317,6 @@ cibcoft.pl
 cibcon.gq
 cibconline-mobile.top
 cibconlinelogin.com
-cibconlineverificator.com
 cibcplus.com
 cibcreferral.ca
 cibcsecure-access.com
@@ -359,6 +356,7 @@ desjardins-accesportails.com
 desjardins-accesportailsd.com
 desjardins-accweb-enligne-secure.com
 desjardins-info24.com
+desjardins-medien.org
 desjardins-portail.com
 desjardins-portailaccesm.com
 desjardins-portailaccessd.com
@@ -367,6 +365,7 @@ desjardins-securities-app.com
 desjardins.active.usdroneteam.com
 desjardins.creditunion-authority.com
 desjardins.pret-mutuel.com
+desjardins.vercel.app
 desjardins17.com
 desjardinsetf.ca
 desjardinsr.com
@@ -696,15 +695,18 @@ isn1-scotiabank.azurewebsites.net
 it-secure.ca
 jmytd.blogspot.sn
 jppost-bmo.top
+julie-desjardins.com
 kellyservicesrecruitmentdep-my.sharepoint.com
 laurentian-fire.000webhostapp.com
 ledgr-walt-secure-td.typedream.app
 lnt3raclaimfnds.pro
 lnterac-accept95185222.sbs
+lnterac-confirm059158881.sbs
 lnterac-confirm0591852222.sbs
 lnterac-deposit.co
 lnterac-id1849128.cfd
 lnterac-mobile.com.mobility.canada.refund.smlblinds.com
+lnterac-payment000591825.sbs
 lnterac-secure.atmentecnologia.com.br
 lnterac.co
 lnteraconline.com
@@ -991,6 +993,7 @@ scotiaconnect-business.at
 scotiaconnect-business.cc
 scotiaconnect-businessdigital.co.com
 scotiaconnect-reference3883.com
+scotiaconnect-scotiabank1.com
 scotiaconnect2fasecure.com
 scotiaconnectlogin.co.com
 scotiaconnectverification.com
@@ -1009,7 +1012,6 @@ scotiaglft.top
 scotiakey.xyz
 scotialivehelp.com
 scotianational.live
-scotiaonline-preventfraud-scotiabank.com
 scotiaonline-signin.com
 scotiaonline-web-service.com
 scotiaonline.com-ssl-m.top
@@ -1060,6 +1062,7 @@ signinattcomdynamicilriaplogin50wxpxaa5y.hxiattdomainupdatevcs.workers.dev
 signinattcomdynamicilriaploginm1z6lg6juw.hxiattdomainupdatevcs.workers.dev
 signinattcomdynamicilriaploginvpbtucenuf.attdomainserverauth.workers.dev
 simplii-financial.com
+stores.cibcbank.com
 suntrustnationalbank.com
 support1-accesd.com
 sv-rbcroyalbank.com
@@ -1148,11 +1151,8 @@ webgitdevelop.pancake.run
 webinterac-trustca-et101.com
 webinterac23-trustca.com
 webscotiavbaonline.com
-website.cibcwczu3.service.one
 webstartd-trezio.wixstudio.com
 worldwide-interactivepay.icu
-ww16.backend.scotiabankrewards.com
-ww25.e.scotiabankrewards.com
 ww38.onlinescotiabank.com
 www1-royalbank-cf.com
 www1-royalbank-ol.com
