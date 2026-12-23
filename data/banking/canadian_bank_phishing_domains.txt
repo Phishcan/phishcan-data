@@ -104,6 +104,7 @@ acceuil-bmo.com
 acceuil-client-bmo.com
 accmouvdesj01ardins.com
 account.ftdropsnetworks.live
+account.scotiabankrewards.com
 accweb-desjardins-enligne-securite.com
 accweb-mouv-desjardins.com
 accweb-mouv3.info
@@ -272,6 +273,7 @@ canadatrust-interacwebsave.com
 carbcroyalbinfo.com
 ch3-tdh5-hepmy.xyz
 charlie-td-doc-por.vu
+chat.cibcbank.com
 ci-bc-onlin.work
 ci-bc-online.xyz
 cib-c-onlin.cyou
@@ -356,7 +358,6 @@ desjardins-accesportails.com
 desjardins-accesportailsd.com
 desjardins-accweb-enligne-secure.com
 desjardins-info24.com
-desjardins-medien.org
 desjardins-portail.com
 desjardins-portailaccesm.com
 desjardins-portailaccessd.com
@@ -365,8 +366,8 @@ desjardins-securities-app.com
 desjardins.active.usdroneteam.com
 desjardins.creditunion-authority.com
 desjardins.pret-mutuel.com
-desjardins.vercel.app
 desjardins17.com
+desjardinsaccesd.com
 desjardinsetf.ca
 desjardinsr.com
 desjardns.creditunion-authority.com
@@ -695,18 +696,15 @@ isn1-scotiabank.azurewebsites.net
 it-secure.ca
 jmytd.blogspot.sn
 jppost-bmo.top
-julie-desjardins.com
 kellyservicesrecruitmentdep-my.sharepoint.com
 laurentian-fire.000webhostapp.com
 ledgr-walt-secure-td.typedream.app
 lnt3raclaimfnds.pro
 lnterac-accept95185222.sbs
-lnterac-confirm059158881.sbs
 lnterac-confirm0591852222.sbs
 lnterac-deposit.co
 lnterac-id1849128.cfd
 lnterac-mobile.com.mobility.canada.refund.smlblinds.com
-lnterac-payment000591825.sbs
 lnterac-secure.atmentecnologia.com.br
 lnterac.co
 lnteraconline.com
@@ -779,6 +777,7 @@ pers0nal-v3rification-sc0tiaban.tekcities.com
 personal-clientatb.myvnc.com
 personalbankingscotiabank.com
 pinverify-world-late-bonus-usaahtml89.td3twy-1yyy9jj9fqgl0.workers.dev
+planmembers.cibcmelon.com
 portail-accesdesjardins.com
 ppplejeiuuuiapppleubmoises.cb09918.tmweb.ru
 premium-scotiabank.vercel.app
@@ -913,6 +912,7 @@ refundinterac-secured.xyz
 refundinterac.xyz
 refundlnterac.com
 registerverificationscotia.com
+remoteaccess.cibcmelon.com
 restablecimiento.scotia.repl.co
 revcanada-directdeposit-webca.com
 revenueinterac.icu
@@ -978,6 +978,7 @@ scotiabank.beonm.org
 scotiabank.co.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.net.pe
+scotiabank.ojv.ailexlegal.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
@@ -993,7 +994,6 @@ scotiaconnect-business.at
 scotiaconnect-business.cc
 scotiaconnect-businessdigital.co.com
 scotiaconnect-reference3883.com
-scotiaconnect-scotiabank1.com
 scotiaconnect2fasecure.com
 scotiaconnectlogin.co.com
 scotiaconnectverification.com
@@ -1062,7 +1062,6 @@ signinattcomdynamicilriaplogin50wxpxaa5y.hxiattdomainupdatevcs.workers.dev
 signinattcomdynamicilriaploginm1z6lg6juw.hxiattdomainupdatevcs.workers.dev
 signinattcomdynamicilriaploginvpbtucenuf.attdomainserverauth.workers.dev
 simplii-financial.com
-stores.cibcbank.com
 suntrustnationalbank.com
 support1-accesd.com
 sv-rbcroyalbank.com
@@ -1153,6 +1152,7 @@ webinterac23-trustca.com
 webscotiavbaonline.com
 webstartd-trezio.wixstudio.com
 worldwide-interactivepay.icu
+ww25.random.scotiabankrewards.com
 ww38.onlinescotiabank.com
 www1-royalbank-cf.com
 www1-royalbank-ol.com
