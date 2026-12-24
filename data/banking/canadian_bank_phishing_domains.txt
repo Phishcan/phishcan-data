@@ -88,7 +88,6 @@ accesd01verif.com
 accesd1uniock.com
 accesd2uniock.com
 accesdesjardins-authentification.online
-accesdesjardins-identification.info
 accesdval.info
 accesdver.info
 accesdverification.info
@@ -365,6 +364,7 @@ desjardins-securities-app.com
 desjardins.active.usdroneteam.com
 desjardins.creditunion-authority.com
 desjardins.pret-mutuel.com
+desjardins.vercel.app
 desjardins17.com
 desjardinsetf.ca
 desjardinsr.com
@@ -768,7 +768,6 @@ onlinetdcard.com
 p.updateinfotd.top
 paiementnumeriq-interac.ca.xsph.ru
 payments.com-transaction-moneris.top
-paypay-card.xbygjtd.cn
 pcfinancialsecureaccess.com
 pcfinancialsecuredweb.com
 pers0nal-v3rification-sc0tiaban.tekcities.com
@@ -867,6 +866,8 @@ rbcroyal-alerts.com
 rbcroyal-secure.com
 rbcroyal-signon.com
 rbcroyalb-alerts.com
+rbcroyalbak.com
+rbcroyalbank-com-bank-accounts-index-html-utm-id-24dc.tail6f905e.ts.net
 rbcroyalbank-personal-banking-account-vericiation-important.diegocarrillophotography.com
 rbcroyalbank-security.com
 rbcroyalbank.ca-auth2.com
@@ -884,6 +885,7 @@ rbcroyalbank1.com
 rbcroyalbank1.netlify.app
 rbcroyalbankcom.testdebit.co
 rbcroyalbankofcanadasecuresignin.roadstarmusicstudio.com
+rbcroyalbanl.com
 rbcroyalbark.com
 rbcroyalbkinfo.com
 rbcroyalert.com
@@ -934,7 +936,6 @@ royalbank.securityauditssl.com
 royalbank2fa.com
 royalbankatlas.com
 royalbankbusiness-admin.com
-royalbankbusiness-secureportal.com
 royalbankca-001-site1.gtempurl.com
 royalbankofai.com
 royalbankofcanada.info
@@ -971,7 +972,6 @@ scotiabank-alert.net
 scotiabank-cl.com
 scotiabank-gift.com
 scotiabank-glft.cc
-scotiabank-helpdesk.com
 scotiabank-jm.com
 scotiabank-sign-in.com
 scotiabank.beonm.org
@@ -988,6 +988,7 @@ scotiabanklivehelpsupport.com
 scotiabankonlineactivity.com
 scotiabanks.net
 scotiabauk-cr.top
+scotiabsnk.com
 scotiachef.xyz
 scotiaconnect-business.at
 scotiaconnect-business.cc
@@ -1011,6 +1012,7 @@ scotiaglft.top
 scotiakey.xyz
 scotialivehelp.com
 scotianational.live
+scotiaonline-preventfraud-scotiabank.com
 scotiaonline-signin.com
 scotiaonline-web-service.com
 scotiaonline.com-ssl-m.top
@@ -1108,7 +1110,6 @@ tdbank.kindlingministries.com
 tdbankdocuments.com
 tdbankingsecured.com
 tdcanadatrustwallet.com
-tdcanandatrust.com
 tdcardservicees.com
 tdclients.co
 tdgzin36bqr86m89u4ks.mbservicesyorkshire.co.uk
