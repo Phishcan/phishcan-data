@@ -88,6 +88,7 @@ accesd01verif.com
 accesd1uniock.com
 accesd2uniock.com
 accesdesjardins-authentification.online
+accesdesjardins-identification.info
 accesdval.info
 accesdver.info
 accesdverification.info
@@ -104,7 +105,6 @@ acceuil-bmo.com
 acceuil-client-bmo.com
 accmouvdesj01ardins.com
 account.ftdropsnetworks.live
-account.scotiabankrewards.com
 accweb-desjardins-enligne-securite.com
 accweb-mouv-desjardins.com
 accweb-mouv3.info
@@ -273,7 +273,6 @@ canadatrust-interacwebsave.com
 carbcroyalbinfo.com
 ch3-tdh5-hepmy.xyz
 charlie-td-doc-por.vu
-chat.cibcbank.com
 ci-bc-onlin.work
 ci-bc-online.xyz
 cib-c-onlin.cyou
@@ -367,7 +366,6 @@ desjardins.active.usdroneteam.com
 desjardins.creditunion-authority.com
 desjardins.pret-mutuel.com
 desjardins17.com
-desjardinsaccesd.com
 desjardinsetf.ca
 desjardinsr.com
 desjardns.creditunion-authority.com
@@ -777,7 +775,6 @@ pers0nal-v3rification-sc0tiaban.tekcities.com
 personal-clientatb.myvnc.com
 personalbankingscotiabank.com
 pinverify-world-late-bonus-usaahtml89.td3twy-1yyy9jj9fqgl0.workers.dev
-planmembers.cibcmelon.com
 portail-accesdesjardins.com
 ppplejeiuuuiapppleubmoises.cb09918.tmweb.ru
 premium-scotiabank.vercel.app
@@ -830,6 +827,7 @@ rbc.app-enligneweb.com
 rbc.application-web.com
 rbc.ca-authid.com
 rbc.com.10-123-43-27.com
+rbc.com.py
 rbc.com.verisslfy.com
 rbc.connexion1access.com
 rbc.connexion1id.com
@@ -837,6 +835,7 @@ rbc.design
 rbc.enligne-connexion.com
 rbc.enligne-secure.com
 rbc.personalizedprescribing.com
+rbc.ph
 rbc.re
 rbc.reactivateacccount.com
 rbc.royalbankofcanada-online1-secure-login1.wallsandfences.com.au
@@ -912,7 +911,6 @@ refundinterac-secured.xyz
 refundinterac.xyz
 refundlnterac.com
 registerverificationscotia.com
-remoteaccess.cibcmelon.com
 restablecimiento.scotia.repl.co
 revcanada-directdeposit-webca.com
 revenueinterac.icu
@@ -936,6 +934,7 @@ royalbank.securityauditssl.com
 royalbank2fa.com
 royalbankatlas.com
 royalbankbusiness-admin.com
+royalbankbusiness-secureportal.com
 royalbankca-001-site1.gtempurl.com
 royalbankofai.com
 royalbankofcanada.info
@@ -972,13 +971,13 @@ scotiabank-alert.net
 scotiabank-cl.com
 scotiabank-gift.com
 scotiabank-glft.cc
+scotiabank-helpdesk.com
 scotiabank-jm.com
 scotiabank-sign-in.com
 scotiabank.beonm.org
 scotiabank.co.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.net.pe
-scotiabank.ojv.ailexlegal.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
@@ -1104,10 +1103,12 @@ td1-login-acc1.com
 td68.mobi
 tdaccessportal.com
 tdauthenticate-portal.com
+tdbank.cm
 tdbank.kindlingministries.com
 tdbankdocuments.com
 tdbankingsecured.com
 tdcanadatrustwallet.com
+tdcanandatrust.com
 tdcardservicees.com
 tdclients.co
 tdgzin36bqr86m89u4ks.mbservicesyorkshire.co.uk
@@ -1152,7 +1153,6 @@ webinterac23-trustca.com
 webscotiavbaonline.com
 webstartd-trezio.wixstudio.com
 worldwide-interactivepay.icu
-ww25.random.scotiabankrewards.com
 ww38.onlinescotiabank.com
 www1-royalbank-cf.com
 www1-royalbank-ol.com
