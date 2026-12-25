@@ -1,5 +1,4 @@
 export const utilities_domains = [
-  "00rogers-tele-com.info",
   "1-833-rogers.com",
   "1-844-rogers.com",
   "107686-webmail-bell-index-csi.weebly.com",
@@ -548,7 +547,6 @@ export const utilities_domains = [
   "rogers-validation-reactivation.bruttascimmia.com",
   "rogers-zone.com",
   "rogers.claims",
-  "rogers.cm",
   "rogers.com-myaccount.cc",
   "rogers.com.invoice76851199.com",
   "rogers.help-bc.com",
@@ -765,7 +763,6 @@ export const utilities_domains = [
   "wm-webmail-shaw31.framer.website",
   "wwbellca.vercel.app",
   "www.www.www.login-okta-emea.campbell-road.com",
-  "www.www.www.www.www.login-onelogin.campbell-road.com",
   "xplornetemail.weebly.com",
   "xplornetvoice-webmail.pages.dev",
   "yahoorogersverify.netlify.app"
