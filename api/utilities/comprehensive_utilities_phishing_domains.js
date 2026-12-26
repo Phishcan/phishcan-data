@@ -1,5 +1,4 @@
 export const utilities_domains = [
-  "00rogers-tele-com.info",
   "1-833-rogers.com",
   "1-844-rogers.com",
   "107686-webmail-bell-index-csi.weebly.com",

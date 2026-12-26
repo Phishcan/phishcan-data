@@ -147,6 +147,7 @@ export const government_domains = [
   "rover-cra.000webhostapp.com",
   "saaq-transfert.com",
   "sdinteriordesigningstudio.com",
+  "service-canada-immigration-cbsa-asfgc.ca",
   "servicecanada.tech",
   "servicecolismondial.com",
   "servicetrust-cra.com",
