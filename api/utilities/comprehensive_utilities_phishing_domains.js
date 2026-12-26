@@ -1,4 +1,5 @@
 export const utilities_domains = [
+  "00rogers-tele-com.info",
   "1-833-rogers.com",
   "1-844-rogers.com",
   "107686-webmail-bell-index-csi.weebly.com",
@@ -208,7 +209,6 @@ export const utilities_domains = [
   "bell.ca.invoice017306.com",
   "bell.e-transferts.com",
   "bell.energy",
-  "bell.ph",
   "bell.refund-3471-3421.com",
   "bell.sa.com",
   "bell.youeventhome.com",
@@ -678,7 +678,6 @@ export const utilities_domains = [
   "shaw-webmail-info.weeblysite.com",
   "shaw-webmail.vercel.app",
   "shaw-windowsltd.co.uk",
-  "shaw.ph",
   "shaw160.framer.website",
   "shaw2021login.weebly.com",
   "shaw211.weebly.com",
