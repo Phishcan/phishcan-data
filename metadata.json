@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-27T07:21:39Z",
+  "last_updated": "2026-12-27T19:23:11Z",
   "feeds": {
     "banking": {
-      "domains": 1176,
-      "new_domains": 15,
+      "domains": 1205,
+      "new_domains": 111,
       "source_file": "canadian_phish_banking_2026-12-27.txt"
     },
     "government": {
-      "domains": 170,
-      "new_domains": 1,
+      "domains": 174,
+      "new_domains": 19,
       "source_file": "canadian_phish_government_2026-12-27.txt"
     },
     "utilities": {
-      "domains": 768,
-      "new_domains": 3,
+      "domains": 748,
+      "new_domains": 17,
       "source_file": "canadian_phish_utilities_2026-12-27.txt"
     },
     "investor-alerts": {
