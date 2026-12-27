@@ -47,6 +47,7 @@ export const government_domains = [
   "canadapost-postescanadako.xyz",
   "canadapost-postescanadaks.xyz",
   "canadapostadjust.com",
+  "canadapostlink.com",
   "canadapostoffice.click",
   "canadapostpostescanadaca.buzz",
   "canadapostt.shop",
