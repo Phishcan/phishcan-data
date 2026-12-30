@@ -859,7 +859,6 @@ car-cra.sh
 carevenueagency.net
 carevenueagencyservice.com
 cbsa-asfc.directsmailsolution.com
-cbsa-za.co.za
 cdntax-canadarevenue.info
 claim-arc.fun
 claim-arc.live
@@ -1111,6 +1110,7 @@ cra2sa.motorcycles
 cra38.com
 cra3c1365.duckdns.org
 cra45.com
+cra9to8a.makeup
 craagency-canada-en.info
 crabankchoice-gouv.com
 crabankchoice-transfer.com
@@ -1802,10 +1802,8 @@ refundcanadarevenuetaxes.com
 refundcanadaservices.com
 refundinteraccanadarevenueagencyonline.com
 refundtax-hm.servehttp.com
-refundtax.co.uk
 refundtax.digital
 refundtaxbenefits.com
-regina-carconnect.ru
 relay-infocolis.com
 relayinfocolis.com
 relivraison-canadaposte.com
@@ -1979,7 +1977,6 @@ serviceontarioreminder.ca
 services-saaq.ca
 services-saaq.info
 servicesdouaniers-canadapost.com
-servicesimmigration.ca
 servicesrevenuecanada.com
 servicetrust-cra.com
 ship-canadapost.com
@@ -2096,5 +2093,6 @@ web2canadapost.ca
 webcanadapost.ca
 webcanadapost.com
 webtrust-refundcra100-details.com
+winnipegroadtracker.ca
 worker-benefit01for8cra.com
 workerbenefits-1001cra.com

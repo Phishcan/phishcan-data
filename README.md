@@ -3,11 +3,11 @@
 Open, regularly updated threat intelligence feeds of Canadian-targeted phishing domains.
 
 ## 📊 Current Stats
-Last Update: 2026-12-30T09:00:49Z
+Last Update: 2026-12-30T21:02:21Z
 
-- 🏦 Banking: 5675 domains
-- ⚡ Utilities: 2109 domains
-- 🏛️ Government: 2100 domains
+- 🏦 Banking: 5664 domains
+- ⚡ Utilities: 2113 domains
+- 🏛️ Government: 2098 domains
 - 📈 Investor Alerts: 1854 domains
 
 ## 📂 Feeds by Sector
