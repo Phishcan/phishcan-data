@@ -886,6 +886,7 @@ bmo1securiser-mescomptes.com
 bmo2016.al
 bmo5.azurewebsites.net
 bmoaccess-web.info
+bmoaccount.com
 bmoalert.com
 bmoalto-login.com
 bmoauthaccess.re
@@ -1178,6 +1179,7 @@ cibc.app-secure2.com
 cibc.at
 cibc.client.insure
 cibc.clientcardreset.com
+cibc.cm
 cibc.mobi.ebm-mobile-anp.cilbc.ws
 cibc.site
 cibc.work
@@ -1682,6 +1684,7 @@ easyweb.wiki
 easyweb1-authentication-td.com
 easyweb1tdintellibanking.net
 easyweb2authentification.online
+easywebads.ee
 easywebbank.com
 easywebbnpnortisbe.com
 easywebdeposit.ca
@@ -2638,7 +2641,6 @@ interac.company
 interac.coupons
 interac.cyou
 interac.digital
-interac.e-transfer.cfd
 interac.e-transfer.tunenbacchanal.com
 interac.e-transfer1.com
 interac.emt.online.ref45554.com
@@ -3411,6 +3413,7 @@ notifications-lnterac.world
 notify-interac.com
 notify-interac.info
 novascotiapower-alert.com
+nprod.cibc.client.insure
 nwsecurity-setdevice-icancel.com
 o-scotiabank.com
 offers-canadatrust-tdca.com
@@ -3549,6 +3552,7 @@ portal-scotia.site
 portal-scotiabank.com
 portal-securebmo.online
 portal-web-bmo.info
+portal.royalbank.net
 portalonline-bmo.com
 portalweb-rbc.info
 post-canada-interac.ca
@@ -4336,6 +4340,7 @@ royalbank1.online
 royalbank2fa.com
 royalbank6.com
 royalbankatlas.com
+royalbankbonds.co.uk
 royalbankbusiness-admin.com
 royalbankbusiness.com
 royalbankca-001-site1.gtempurl.com
@@ -4371,6 +4376,7 @@ royalbankreset.com
 royalbanks.me
 royalbanksecured.com
 royalbanksecurity.org
+royalbanksofmomortgages.com
 royalbanksupport.info
 royalbankverifycompleteid.com
 royalbcanadasecure-verify.com
@@ -4552,8 +4558,8 @@ scotiabank-gift.com
 scotiabank-glft.cc
 scotiabank-global.com
 scotiabank-help.com
-scotiabank-io.bootzlet.com
 scotiabank-jm.com
+scotiabank-mypersonal.com
 scotiabank-mysecurelogin.com
 scotiabank-reset-policycad.ca
 scotiabank-reset-policyv-cad.com
@@ -4569,10 +4575,13 @@ scotiabank-validation.com
 scotiabank-verify.com
 scotiabank.beonm.org
 scotiabank.blog
+scotiabank.bootlet.is
+scotiabank.cadd8.de
 scotiabank.capital
 scotiabank.co.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.net.pe
+scotiabank.pictures
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
@@ -4583,12 +4592,14 @@ scotiabankgift.com
 scotiabankglobal.com
 scotiabanking-access.services
 scotiabanking-canada.org.ph
+scotiabankjamaica.boozlet.fi
+scotiabankjamaica.booztdesigners.fi
 scotiabanklivehelpsupport.com
 scotiabankonlineactivity.com
 scotiabankpersonal.com
-scotiabankperu.clubboozt.com
 scotiabankportal.support
 scotiabanks.finance
+scotiabanksecuredevices.com
 scotiabanksecurity.com
 scotiabanksupport.ca
 scotiabankverify.com
@@ -4615,7 +4626,6 @@ scotiadevicesecurelogin.com
 scotiaenligne.com
 scotiaenlima.xyz
 scotiaenlinea.com.mx
-scotiafinancialonline.com
 scotiaform.com
 scotiag87ycash9u.com
 scotiagam.com.cobblestonesw.com
@@ -4911,6 +4921,8 @@ secure-verifyinterac.com
 secure-wallet.ca
 secure-web-rbc.com
 secure-wirelessportal.ca
+secure.cibc.cadd7.de
+secure.cibc.cadd8.de
 secure09s-novasc0tia.us
 secure1-bmo.com
 secure1-rbcalert0.com
@@ -5082,7 +5094,6 @@ securitytdeasyweb1.com
 securityverify-uber.ca
 secvalmu96bm09zr.entendre.finance
 sendmoneynowinterac.com
-sensor-scotiabank-gcp.tenetsecurity.io
 service-interac.com
 service-interacdeposit.info
 service-lnterac-signin.com
