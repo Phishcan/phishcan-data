@@ -304,7 +304,6 @@ accessdesjj.com
 accesslbmo.com
 accesso.ca
 accessonline-royalbank.com
-accessreadyontario.ca
 accesweb-caissepopulairedesj-support.info
 accesweb-desj.com
 acceswebdesjardins.com
@@ -573,7 +572,6 @@ authorizedetransfers.com
 authorizesecureinterac.com
 authorizetd.net
 authorizetransferdeposit.com
-authorlottieblue.ca
 authpmt-uber.ca
 authpmtpro-uber.ca
 authpro-uber.ca
@@ -886,7 +884,6 @@ bmo1securiser-mescomptes.com
 bmo2016.al
 bmo5.azurewebsites.net
 bmoaccess-web.info
-bmoaccount.com
 bmoalert.com
 bmoalto-login.com
 bmoauthaccess.re
@@ -1179,7 +1176,6 @@ cibc.app-secure2.com
 cibc.at
 cibc.client.insure
 cibc.clientcardreset.com
-cibc.cm
 cibc.mobi.ebm-mobile-anp.cilbc.ws
 cibc.site
 cibc.work
@@ -1704,7 +1700,6 @@ easywebsyncrination.com
 easywebtd-reset.com
 easywebtd.info
 easywebtdaccess.com
-easywebtdadmin.com
 easywebtdintellibanking.net
 easywebtdrequestverification.com
 easywebtdverify.com
@@ -2203,6 +2198,7 @@ gst-interacdeposit.help
 gstdepositinterac.com
 gsthst46interacportal-gov.ca
 gstinteractransfer.com
+happilyeverafterbc.com
 help-cibc.com
 help-easyweb.com
 help-rbc.com
@@ -3026,7 +3022,6 @@ laurentian.org.cn
 laurentianbank-secure.com
 laurentiandirect.com
 ledgr-walt-secure-td.typedream.app
-lgczabmo.sbs
 lienssecurise-desjardins-marc.business
 limit-deposit-interac.com
 lnt3rac-d3p.com
@@ -3413,7 +3408,6 @@ notifications-lnterac.world
 notify-interac.com
 notify-interac.info
 novascotiapower-alert.com
-nprod.cibc.client.insure
 nwsecurity-setdevice-icancel.com
 o-scotiabank.com
 offers-canadatrust-tdca.com
@@ -3552,7 +3546,7 @@ portal-scotia.site
 portal-scotiabank.com
 portal-securebmo.online
 portal-web-bmo.info
-portal.royalbank.net
+portaldascasascotia.com.br
 portalonline-bmo.com
 portalweb-rbc.info
 post-canada-interac.ca
@@ -3570,6 +3564,7 @@ prosperacapitals.org
 prosperacapitaltrading.info
 prosperacapitaltradings.info
 prosperadigital.agency
+prosperadigital.tech
 prosperagenius.com
 prosperahead.ru
 prosperai.sbs
@@ -4044,7 +4039,6 @@ rbconlinesecured.com
 rbconlinesecurity.ca
 rbconlinesignin.com
 rbconlinewebchat.web.app
-rbconsultoriajuridica.com.br
 rbcpersonalverification.info
 rbcportal-cancellation.cfd
 rbcportal-support.cfd
@@ -4340,7 +4334,6 @@ royalbank1.online
 royalbank2fa.com
 royalbank6.com
 royalbankatlas.com
-royalbankbonds.co.uk
 royalbankbusiness-admin.com
 royalbankbusiness.com
 royalbankca-001-site1.gtempurl.com
@@ -4376,7 +4369,6 @@ royalbankreset.com
 royalbanks.me
 royalbanksecured.com
 royalbanksecurity.org
-royalbanksofmomortgages.com
 royalbanksupport.info
 royalbankverifycompleteid.com
 royalbcanadasecure-verify.com
@@ -4552,6 +4544,7 @@ scotiabank-auth.com
 scotiabank-authentication.ca
 scotiabank-authentications.com
 scotiabank-authenticator.com
+scotiabank-bci.boozt.services
 scotiabank-card-inve-tapv.bolt.host
 scotiabank-cl.com
 scotiabank-gift.com
@@ -4559,7 +4552,6 @@ scotiabank-glft.cc
 scotiabank-global.com
 scotiabank-help.com
 scotiabank-jm.com
-scotiabank-mypersonal.com
 scotiabank-mysecurelogin.com
 scotiabank-reset-policycad.ca
 scotiabank-reset-policyv-cad.com
@@ -4575,13 +4567,11 @@ scotiabank-validation.com
 scotiabank-verify.com
 scotiabank.beonm.org
 scotiabank.blog
-scotiabank.bootlet.is
-scotiabank.cadd8.de
 scotiabank.capital
 scotiabank.co.com
 scotiabank.hyperedge-resolver.pro
 scotiabank.net.pe
-scotiabank.pictures
+scotiabank.tenetsecurity.io
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
@@ -4592,14 +4582,12 @@ scotiabankgift.com
 scotiabankglobal.com
 scotiabanking-access.services
 scotiabanking-canada.org.ph
-scotiabankjamaica.boozlet.fi
-scotiabankjamaica.booztdesigners.fi
 scotiabanklivehelpsupport.com
 scotiabankonlineactivity.com
+scotiabankpe.com
 scotiabankpersonal.com
 scotiabankportal.support
 scotiabanks.finance
-scotiabanksecuredevices.com
 scotiabanksecurity.com
 scotiabanksupport.ca
 scotiabankverify.com
@@ -4636,7 +4624,6 @@ scotiagift.vip
 scotiagiftcl.top
 scotiagiftpe.com
 scotiaglft.top
-scotiagoumi.my.id
 scotiahhghugyt.click
 scotiainformationsecurity.com
 scotiainfosecurerecovery.com
@@ -4645,7 +4632,6 @@ scotialogin-secure.com
 scotiamobile12fa.info
 scotiamobilesecurity.com
 scotiamobileverificationservice.com
-scotiamucosal.my.id
 scotian-onlines-resets.com
 scotianetwork.com
 scotianetworks.com
@@ -4720,11 +4706,11 @@ scotiasecurityprofile.com
 scotiasecurityprofilerecovery.com
 scotiasecurityservice.com
 scotiasecurityserviceonline.com
-scotiasemic.my.id
 scotiaservicecanada.ca
 scotiaserviceonlinesecurity.com
 scotiaservicescanada.com
 scotiasignin.com
+scotiasupport.help
 scotiasverification.com
 scotiatransac-cancellation.sbs
 scotiatrinidad.com
@@ -4921,8 +4907,6 @@ secure-verifyinterac.com
 secure-wallet.ca
 secure-web-rbc.com
 secure-wirelessportal.ca
-secure.cibc.cadd7.de
-secure.cibc.cadd8.de
 secure09s-novasc0tia.us
 secure1-bmo.com
 secure1-rbcalert0.com
@@ -4946,7 +4930,6 @@ securebankingrbc.info
 securebmonline.com
 securecad-interac7yzx.info
 securecaiportal.ca
-securecamdennationalbank.com
 securecdnsent.ca
 securecibc.com
 securecibc.info
@@ -5094,6 +5077,8 @@ securitytdeasyweb1.com
 securityverify-uber.ca
 secvalmu96bm09zr.entendre.finance
 sendmoneynowinterac.com
+sensor-scotiabank.tenetsecurity.io
+serverpartdealsonline.com
 service-interac.com
 service-interacdeposit.info
 service-lnterac-signin.com
@@ -5106,6 +5091,7 @@ serviceinstitutiontdbk.ca
 serviceinteracca.com
 serviceontario-etransfer.com
 servicesderbc.shop
+servus-ulla.de
 servusholdings.com
 session-rbc.info
 sh-scotiabank.com
@@ -5208,6 +5194,7 @@ tangerinefare.gl
 tangerineguaranteedholdings.info
 tangerinehelp.com
 tangerinepersonnal1consulting.info
+tangerineplayhub.com
 tangerinerecovery.com
 tangerines.cc
 tangerines.live
@@ -5215,7 +5202,6 @@ tangerinesecureconnect.com
 tangerinesecurity.com
 tangerinespea.monster
 tangerinevpn.com
-taxflowpartnersltdaccountshelp.com
 taxref-interac.com
 taxreturninterac.com
 td-4724-09xx-0personal1-banking.xyz
@@ -5370,6 +5356,7 @@ tdeasywebbrowser.ca
 tdeasywebrequestverification.com
 tdeasywebsecureverify.com
 tdeasywebverification.com
+tdecu-sso-auth.com
 tdfm-update.com
 tdfraudalerts.link
 tdgreenbanking.ca
@@ -5671,5 +5658,6 @@ www6.rbc.com.webapp.ukv0.signin.logon.xhtml.mbkleinco.com
 www6.rbc.com.webapp.ukv0.signin.logon.xhtml.ruta-altiplano.com
 wwwl0gin-clbc.com
 wwwm0bi-clbc.com
+x31rbc.asia
 xn--rbconlinebaking-bv3h.com
 yuhjomyygtrbcr.info
