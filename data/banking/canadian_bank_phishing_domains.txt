@@ -2233,6 +2233,7 @@ iaccess-rbc-auth-info.com
 iaccess-rbc-vrfy-info.com
 icbcservicecad-interac.info
 id-rbc.com
+id.scotiabank.nowsecure.com
 identity-login.ca
 identity-rbc.com
 identityeasyweb-td.ink
@@ -3213,6 +3214,7 @@ logintrustwalletd.gitbook.io
 lp-scotiabank.com
 lt-etransfer.ca
 m-1authwebtd.com
+m.royalbank.com.cn
 ma-rbcroyalbank.com
 ma-rbcroyalbank1.com
 mail.bancaslnternetempresas-scotiabank.online
@@ -4080,6 +4082,7 @@ rbcroyalbank-verify.info
 rbcroyalbank.ca-auth2.com
 rbcroyalbank.ca-online2.com
 rbcroyalbank.ca-web1.com
+rbcroyalbank.cloud
 rbcroyalbank.com.amsarmedical.com
 rbcroyalbank.com.kerjapandai.com
 rbcroyalbank.icu
@@ -4326,6 +4329,7 @@ royalbank.com.cgi-bin-rbaccess-rbcgi3m01f51f-f73ibrequest.shop
 royalbank.com.cgi-bin-rbaccess-rbcgi3m01f57f-f13ibrequest.xyz
 royalbank.com.cgi-bin-rbaccess-rbcgi3m01f71f-f21ibrequest.top
 royalbank.com.cgi-bin-rbaccess-rbcgi3m01f81f-f21ibrequest.top
+royalbank.com.cn
 royalbank.com.elpeetha.com.au
 royalbank.gcplibrary.com
 royalbank.securityauditssl.com
@@ -4339,6 +4343,7 @@ royalbankbusiness.com
 royalbankca-001-site1.gtempurl.com
 royalbankcanada.info
 royalbankclientsupport.com
+royalbankers.ifincloud.in
 royalbankfund.click
 royalbanking-canada-rbcsecure-online.info
 royalbanking-canada-verifysecureonline.info
@@ -4347,6 +4352,7 @@ royalbanking-canadaverify-secureonline.info
 royalbanking-canadaverifysecureonline.info
 royalbanking-securesignin.info
 royalbanking-unlock.online
+royalbankingca.com
 royalbankingcanada-verify-secureonline.info
 royalbankingcanada.ca
 royalbankingrbc.info
@@ -4391,6 +4397,7 @@ sc-rbcroyalbank1.com
 sc0t1a.xyz
 sc0tia.online
 scan.royalbank.pro
+schwabauth.parmeetdx.synology.me
 sco1authaticavscotia.icu
 scocanada-secureaccess.com
 scocanada-security-onlineaccess.com
@@ -4544,7 +4551,6 @@ scotiabank-auth.com
 scotiabank-authentication.ca
 scotiabank-authentications.com
 scotiabank-authenticator.com
-scotiabank-bci.boozt.services
 scotiabank-card-inve-tapv.bolt.host
 scotiabank-cl.com
 scotiabank-gift.com
@@ -4560,6 +4566,7 @@ scotiabank-reset-policyvcad.com
 scotiabank-reset.com
 scotiabank-scotiaonline.com
 scotiabank-secure.com
+scotiabank-secure.info
 scotiabank-securitywebsite01.com
 scotiabank-sign-in.com
 scotiabank-uas6-cams.com
@@ -4569,13 +4576,18 @@ scotiabank.beonm.org
 scotiabank.blog
 scotiabank.capital
 scotiabank.co.com
+scotiabank.espace-client-fr.com
+scotiabank.fyi
 scotiabank.hyperedge-resolver.pro
 scotiabank.net.pe
-scotiabank.tenetsecurity.io
+scotiabank.photos
+scotiabank.telecosms.com
 scotiabanka.cc
 scotiabankalert-trinidad.com
 scotiabankalerts-trinidad.com
+scotiabankbitcoin.com
 scotiabankcasecure.com
+scotiabankccc.com
 scotiabankcl.cc
 scotiabankdelperu.com
 scotiabankgift.com
@@ -4584,12 +4596,13 @@ scotiabanking-access.services
 scotiabanking-canada.org.ph
 scotiabanklivehelpsupport.com
 scotiabankonlineactivity.com
-scotiabankpe.com
 scotiabankpersonal.com
+scotiabankperu.booztpremium.com
 scotiabankportal.support
 scotiabanks.finance
 scotiabanksecurity.com
 scotiabanksupport.ca
+scotiabankuatcmg1.boozt.sg
 scotiabankverify.com
 scotiabauk-cr.top
 scotiabnsonline.info
@@ -5077,7 +5090,6 @@ securitytdeasyweb1.com
 securityverify-uber.ca
 secvalmu96bm09zr.entendre.finance
 sendmoneynowinterac.com
-sensor-scotiabank.tenetsecurity.io
 serverpartdealsonline.com
 service-interac.com
 service-interacdeposit.info
@@ -5374,6 +5386,7 @@ tdpayonline.ca
 tdreset-business.com
 tdrestoreweb.com
 tdrestoreweb.online
+tdrservice.ee
 tdsecure-portal.com
 tdsecured-web.com
 tdsecured.com

@@ -1139,7 +1139,6 @@ export const utilities_domains = [
   "myrogers-accountbalance.support",
   "myrogers-accountcredit.support",
   "myrogers-accountverification1.com",
-  "myrogers-app-update.premieroilfields.com",
   "myrogers-billassistance.com",
   "myrogers-billing.com",
   "myrogers-fraudprevention.com",
